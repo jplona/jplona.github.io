@@ -1,15 +1,16 @@
 (() => {
+  const normalizeTheme = (t) => (t === "modern" || t === "concise" ? t : "classic");
   const themeButtons = Array.from(document.querySelectorAll("[data-set-theme]"));
   const syncThemeButtons = (mode) => {
     for (const btn of themeButtons) {
       btn.setAttribute("aria-pressed", btn.dataset.setTheme === mode ? "true" : "false");
     }
   };
-  const currentTheme = document.documentElement.getAttribute("data-theme") === "modern" ? "modern" : "classic";
+  const currentTheme = normalizeTheme(document.documentElement.getAttribute("data-theme"));
   syncThemeButtons(currentTheme);
   for (const btn of themeButtons) {
     btn.addEventListener("click", () => {
-      const mode = btn.dataset.setTheme === "modern" ? "modern" : "classic";
+      const mode = normalizeTheme(btn.dataset.setTheme);
       document.documentElement.setAttribute("data-theme", mode);
       try {
         localStorage.setItem("recipe-theme", mode);
@@ -17,6 +18,12 @@
       syncThemeButtons(mode);
     });
   }
+
+  document.addEventListener("click", (e) => {
+    const cell = e.target.closest(".concise-table.is-interactive td:not(.concise-spacer)");
+    if (!cell) return;
+    cell.classList.toggle("is-done");
+  });
 
   const searchInput = document.getElementById("recipe-search");
   const clearBtn = document.getElementById("clear-search");

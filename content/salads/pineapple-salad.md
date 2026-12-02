@@ -16,3 +16,14 @@ Missing: false
 
 ## Instructions
 Heat pineapple & stir in gelatin until dissolved, cool thoroughly. Fold in cottage cheese, pecans & cool whip. Chill until firm & serve.
+
+## Concise
+> fold in
+  > stir until | dissolved; | cool thoroughly
+    > heat
+      - 1 lg can crushed Pineapple
+    - 1 box Strawberry gelatin
+  - 1 cup Cottage Cheese (1#)
+  - 1 cup Pecans
+  - 1 lg Cool whip
+finish: Chill until firm & serve

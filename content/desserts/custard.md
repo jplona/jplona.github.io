@@ -18,3 +18,17 @@ Missing: false
 Beat egg yolks & sugar until ribbons form. Add 1 cup hot milk. Cook until thick. Add 2 tbsp chilled butter. Add Vanilla.
 
 Top with fresh fruit----raspberries, peaches, blueberries or strawberries
+
+## Concise
+> stir in
+  > stir in
+    > cook until | thick
+      > combine
+        > beat until | ribbons form
+          - 4 Egg Yolks
+          - 1 cup Sugar
+        > heat until hot
+          - 1 cup Milk
+    - 2 tbsp Butter (chilled)
+  - 1 1/2 tsp Vanilla
+finish: Top with fresh fruit — raspberries, peaches, blueberries, or strawberries

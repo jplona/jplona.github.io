@@ -15,3 +15,11 @@ Missing: false
 
 ## Instructions
 In small bowl, combine all ingredients. Makes 4 servings as garnish.
+
+## Concise
+> combine in | small bowl
+  - 1 cup Grape Tomatoes, quartered
+  - 1 tbsp Red Onion, finely minced
+  - 1 Jalapeno Chile, seed & finely mince
+  - 1/2 tsp Salt
+finish: Makes 4 servings as garnish

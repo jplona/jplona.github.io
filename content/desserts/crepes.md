@@ -20,3 +20,19 @@ Combine flour, salt, & milk, beating at medium speed of electric mixer until smo
 
 ## Notes
 Filling: Use Preserves, cottage cheese, etc. Cherries, etc
+
+## Concise
+> flip & cook | 30 sec more
+  > pour 2 tbsp, | tilt to spread | & cook 1 min
+    > refrigerate | batter 1 hr
+      > stir in
+        > add & beat well
+          > beat med. speed | until smooth
+            - 1 cup All-Purpose Flour
+            - 1/4 tsp Salt
+            - 1 1/4 cups Milk
+          - 2 Eggs
+        - 2 tbsp Butter or Margarine, melted
+    > brush 6" crepe pan | & heat until hot
+      - Vegetable Oil
+finish: Cool on towel; fill with preserves, cottage cheese, cherries, etc.

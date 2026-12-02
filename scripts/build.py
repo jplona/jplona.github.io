@@ -47,6 +47,34 @@ class IngredientBlock:
 
 
 @dataclass
+class ConciseNode:
+    kind: str  # "ing" or "step"
+    text: str
+    children: list[ConciseNode] = field(default_factory=list)
+    r0: int = 0
+    r1: int = 0
+    c0: int = 0
+    c1: int = 0
+
+
+@dataclass
+class ConciseSpec:
+    prep: list[str]
+    roots: list[ConciseNode]
+    finish: list[str]
+
+
+@dataclass
+class GridCell:
+    r0: int
+    r1: int
+    c0: int
+    c1: int
+    kind: str  # "ing", "step", "spacer"
+    text: str = ""
+
+
+@dataclass
 class RecipeDoc:
     title: str
     slug: str
@@ -62,6 +90,7 @@ class RecipeDoc:
     notes: list[str]
     clipart: list[str]
     missing_text: str
+    concise: ConciseSpec | None = None
 
     @property
     def url_path(self) -> str:
@@ -121,6 +150,188 @@ def correction_mailto(r: RecipeDoc) -> str:
     return mailto_href(f"Recipe correction: {r.title}", body)
 
 
+def parse_concise_section(lines: list[str], source_name: str = "") -> ConciseSpec:
+    prep: list[str] = []
+    finish: list[str] = []
+    roots: list[ConciseNode] = []
+    stack: list[tuple[int, ConciseNode]] = []
+
+    for lineno, raw_line in enumerate(lines, start=1):
+        if not raw_line.strip():
+            continue
+        ws_len = len(raw_line) - len(raw_line.lstrip(" \t"))
+        leading = raw_line[:ws_len]
+        if "\t" in leading:
+            raise ValueError(f"{source_name} concise line {lineno}: tabs not allowed in indentation")
+        if ws_len % 2 != 0:
+            raise ValueError(f"{source_name} concise line {lineno}: odd indentation ({ws_len})")
+        text_line = raw_line[ws_len:].strip()
+
+        if ws_len == 0:
+            if text_line.startswith("prep:"):
+                if roots or finish:
+                    raise ValueError(f"{source_name} concise line {lineno}: prep: must precede step trees")
+                val = text_line[5:].strip()
+                if not val:
+                    raise ValueError(f"{source_name} concise line {lineno}: empty prep: banner")
+                prep.append(val)
+                continue
+            if text_line.startswith("finish:"):
+                if not roots:
+                    raise ValueError(f"{source_name} concise line {lineno}: finish: must follow step trees")
+                val = text_line[7:].strip()
+                if not val:
+                    raise ValueError(f"{source_name} concise line {lineno}: empty finish: banner")
+                finish.append(val)
+                continue
+            if finish:
+                raise ValueError(f"{source_name} concise line {lineno}: unexpected tree after finish:")
+            if not text_line.startswith("> "):
+                raise ValueError(f"{source_name} concise line {lineno}: root node must start with '> '")
+            label = text_line[2:].strip()
+            if not label:
+                raise ValueError(f"{source_name} concise line {lineno}: empty step label")
+            node = ConciseNode("step", label)
+            roots.append(node)
+            stack = [(0, node)]
+        else:
+            if finish:
+                raise ValueError(f"{source_name} concise line {lineno}: unexpected indented line after finish:")
+            while stack and stack[-1][0] >= ws_len:
+                stack.pop()
+            if not stack or stack[-1][0] != ws_len - 2:
+                raise ValueError(f"{source_name} concise line {lineno}: invalid indent jump to {ws_len}")
+            parent = stack[-1][1]
+            if parent.kind != "step":
+                raise ValueError(f"{source_name} concise line {lineno}: ingredient cannot have children")
+            if text_line.startswith("> "):
+                label = text_line[2:].strip()
+                if not label:
+                    raise ValueError(f"{source_name} concise line {lineno}: empty step label")
+                node = ConciseNode("step", label)
+            elif text_line.startswith("- "):
+                label = text_line[2:].strip()
+                if not label:
+                    raise ValueError(f"{source_name} concise line {lineno}: empty ingredient")
+                node = ConciseNode("ing", label)
+            else:
+                raise ValueError(f"{source_name} concise line {lineno}: expected '> ' or '- ', got {text_line!r}")
+            parent.children.append(node)
+            stack.append((ws_len, node))
+
+    if not roots:
+        raise ValueError(f"{source_name} concise section has no step trees")
+
+    def validate_node(node: ConciseNode) -> None:
+        if node.kind == "step":
+            if not node.children:
+                raise ValueError(f"{source_name}: step {node.text!r} has no children")
+            for ch in node.children:
+                validate_node(ch)
+        elif node.children:
+            raise ValueError(f"{source_name}: ingredient {node.text!r} cannot have children")
+
+    for rt in roots:
+        validate_node(rt)
+    return ConciseSpec(prep=prep, roots=roots, finish=finish)
+
+
+def layout_concise_grid(spec: ConciseSpec) -> tuple[int, int, list[GridCell]]:
+    next_row = 0
+
+    def pass1(u: ConciseNode) -> None:
+        nonlocal next_row
+        if u.kind == "ing":
+            u.r0 = u.r1 = next_row
+            u.c0 = u.c1 = 0
+            next_row += 1
+            return
+        for ch in u.children:
+            pass1(ch)
+        u.r0 = u.children[0].r0
+        u.r1 = u.children[-1].r1
+        u.c0 = 1 + max(ch.c0 for ch in u.children)
+
+    for rt in spec.roots:
+        pass1(rt)
+
+    total_rows = next_row
+    max_col = max(rt.c0 for rt in spec.roots)
+    total_cols = max_col + 1
+    cells: list[GridCell] = []
+
+    def pass2(u: ConciseNode, target_c1: int) -> None:
+        u.c1 = target_c1
+        cells.append(GridCell(u.r0, u.r1, u.c0, u.c1, "step", u.text))
+        i = 0
+        n = len(u.children)
+        while i < n:
+            ch = u.children[i]
+            if ch.kind == "step":
+                pass2(ch, u.c0 - 1)
+                i += 1
+            else:
+                j = i
+                while j < n and u.children[j].kind == "ing":
+                    ing = u.children[j]
+                    cells.append(GridCell(ing.r0, ing.r1, 0, 0, "ing", ing.text))
+                    j += 1
+                if u.c0 > 1:
+                    cells.append(GridCell(u.children[i].r0, u.children[j - 1].r1, 1, u.c0 - 1, "spacer", ""))
+                i = j
+
+    for rt in spec.roots:
+        pass2(rt, max_col)
+
+    seen = [[0] * total_cols for _ in range(total_rows)]
+    for cell in cells:
+        if not (0 <= cell.r0 <= cell.r1 < total_rows and 0 <= cell.c0 <= cell.c1 < total_cols):
+            raise ValueError(f"Out-of-bounds cell {cell}")
+        for rr in range(cell.r0, cell.r1 + 1):
+            for cc in range(cell.c0, cell.c1 + 1):
+                seen[rr][cc] += 1
+                if seen[rr][cc] != 1:
+                    raise ValueError(f"Overlapping cell at ({rr}, {cc})")
+    for rr in range(total_rows):
+        for cc in range(total_cols):
+            if seen[rr][cc] != 1:
+                raise ValueError(f"Uncovered grid position ({rr}, {cc})")
+
+    return total_rows, total_cols, cells
+
+
+def fmt_concise_text(text: str) -> str:
+    return "<br>".join(esc(part.strip()) for part in text.split(" | ") if part.strip())
+
+
+def render_concise_table_html(spec: ConciseSpec, interactive: bool = True) -> str:
+    total_rows, total_cols, cells = layout_concise_grid(spec)
+    by_row: list[list[GridCell]] = [[] for _ in range(total_rows)]
+    for cell in cells:
+        by_row[cell.r0].append(cell)
+    for row_cells in by_row:
+        row_cells.sort(key=lambda c: c.c0)
+
+    tr_html: list[str] = []
+    for p in spec.prep:
+        tr_html.append(f'<tr class="concise-banner concise-prep"><td colspan="{total_cols}">{fmt_concise_text(p)}</td></tr>')
+    for r_idx in range(total_rows):
+        tds: list[str] = []
+        for cell in by_row[r_idx]:
+            rs = cell.r1 - cell.r0 + 1
+            cs = cell.c1 - cell.c0 + 1
+            rs_attr = f' rowspan="{rs}"' if rs > 1 else ""
+            cs_attr = f' colspan="{cs}"' if cs > 1 else ""
+            body = fmt_concise_text(cell.text) if cell.text else ""
+            tds.append(f'<td class="concise-{cell.kind}"{rs_attr}{cs_attr}>{body}</td>')
+        tr_html.append(f'<tr>{"".join(tds)}</tr>')
+    for f_txt in spec.finish:
+        tr_html.append(f'<tr class="concise-banner concise-finish"><td colspan="{total_cols}">{fmt_concise_text(f_txt)}</td></tr>')
+
+    cls = "concise-table is-interactive" if interactive else "concise-table"
+    return f'<div class="concise-table-wrap"><table class="{cls}"><tbody>{"".join(tr_html)}</tbody></table></div>'
+
+
 def parse_markdown_recipe(path: Path) -> RecipeDoc:
     raw = path.read_text(encoding="utf-8")
     header_part, _, body_part = raw.partition("\n\n")
@@ -177,6 +388,9 @@ def parse_markdown_recipe(path: Path) -> RecipeDoc:
         if p.strip()
     ]
     missing_text = "\n".join(sections.get("Missing Card", [])).strip()
+    concise: ConciseSpec | None = None
+    if "Concise" in sections and any(ln.strip() for ln in sections["Concise"]):
+        concise = parse_concise_section(sections["Concise"], str(path))
 
     return RecipeDoc(
         title=title,
@@ -193,6 +407,7 @@ def parse_markdown_recipe(path: Path) -> RecipeDoc:
         notes=notes,
         clipart=clipart,
         missing_text=missing_text,
+        concise=concise,
     )
 
 
@@ -201,6 +416,7 @@ def render_theme_toggle() -> str:
         '<div class="theme-switch" role="group" aria-label="Theme">'
         '<button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button>'
         '<button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button>'
+        '<button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button>'
         "</div>"
     )
 
@@ -225,7 +441,7 @@ def render_head(title: str, description: str, canonical_path: str) -> str:
   <script>
     try {{
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     }} catch (e) {{}}
   </script>
 </head>"""
@@ -307,6 +523,11 @@ def render_recipe_article(r: RecipeDoc, interactive: bool = True, heading_tag: s
           <h2>Family Note</h2>
           {notes_ps}
         </aside>"""
+        concise_html = (
+            f'\n      <div class="concise-view">{render_concise_table_html(r.concise, interactive=interactive)}{notes_html}</div>'
+            if r.concise is not None
+            else ""
+        )
         body_html = f"""
       <div class="recipe-columns">
         <section class="ingredients-col">
@@ -322,7 +543,7 @@ def render_recipe_article(r: RecipeDoc, interactive: bool = True, heading_tag: s
             {notes_html}
           </div>
         </section>
-      </div>"""
+      </div>{concise_html}"""
 
     return f"""<article class="recipe-card{' is-missing' if r.missing else ''}"{id_attr}>
     <header class="card-header">
@@ -650,6 +871,21 @@ STYLE_CSS = """\
   --radius: 10px;
 }
 
+[data-theme="concise"] {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --surface-muted: #e8eef5;
+  --ink: #141920;
+  --muted: #4b5563;
+  --accent: #1d4f7a;
+  --accent-soft: #e6f0f8;
+  --border: #c9d5e2;
+  --rule: #1d4f7a;
+  --shadow: 0 2px 8px rgba(20, 25, 32, 0.06);
+  --radius: 6px;
+  --grid-line: #1d4f7a;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -793,6 +1029,8 @@ a {
 
 .nav-actions {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.5rem;
 }
 
@@ -1371,8 +1609,90 @@ a {
 
 [data-theme="modern"] .card-clipart,
 [data-theme="modern"] .card-thumb,
-[data-theme="modern"] .classic-colon {
+[data-theme="modern"] .classic-colon,
+[data-theme="concise"] .card-clipart,
+[data-theme="concise"] .card-thumb,
+[data-theme="concise"] .classic-colon {
   display: none;
+}
+
+.concise-view {
+  display: none;
+}
+
+[data-theme="concise"] .recipe-columns {
+  display: none !important;
+}
+
+[data-theme="concise"] .concise-view {
+  display: block;
+}
+
+[data-theme="concise"] .recipe-card {
+  border-top: 4px solid var(--accent);
+}
+
+[data-theme="concise"] .recipe-card .card-header {
+  border-bottom: 0;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.concise-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.concise-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid var(--grid-line, #1d4f7a);
+  background: #ffffff;
+  color: #141920;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.35;
+}
+
+.concise-table td {
+  border: 1.5px solid var(--grid-line, #1d4f7a);
+  vertical-align: middle;
+}
+
+.concise-banner td {
+  text-align: center;
+  background: #f8fafc;
+  font-weight: 500;
+  padding: 0.42rem 0.75rem;
+}
+
+.concise-ing {
+  text-align: left;
+  width: 42%;
+  min-width: 165px;
+  padding: 0.42rem 0.65rem;
+}
+
+.concise-step {
+  text-align: center;
+  min-width: 64px;
+  padding: 0.42rem 0.55rem;
+}
+
+.concise-spacer {
+  padding: 0;
+  background: #ffffff;
+}
+
+.concise-table.is-interactive td:not(.concise-spacer) {
+  cursor: pointer;
+}
+
+.concise-table.is-interactive td.is-done {
+  text-decoration: line-through;
+  opacity: 0.45;
+  background: #f4f6f8;
 }
 
 [data-theme="classic"] .btn-outline,
@@ -1550,22 +1870,45 @@ a {
     border-left: 1.5px solid #111111;
     flex: 1;
   }
+  [data-theme="concise"] .concise-table-wrap {
+    overflow: visible;
+  }
+  [data-theme="concise"] .concise-table {
+    border: 1.5px solid #1d4f7a;
+    font-size: 9.5pt;
+    line-height: 1.3;
+  }
+  [data-theme="concise"] .concise-table td {
+    border: 1px solid #1d4f7a;
+  }
+  [data-theme="concise"] .concise-ing {
+    min-width: 0;
+    padding: 3pt 5pt;
+  }
+  [data-theme="concise"] .concise-step {
+    min-width: 0;
+    padding: 3pt 4pt;
+  }
+  [data-theme="concise"] .concise-banner td {
+    padding: 3pt 6pt;
+  }
 }
 """
 
 APP_JS = """\
 (() => {
+  const normalizeTheme = (t) => (t === "modern" || t === "concise" ? t : "classic");
   const themeButtons = Array.from(document.querySelectorAll("[data-set-theme]"));
   const syncThemeButtons = (mode) => {
     for (const btn of themeButtons) {
       btn.setAttribute("aria-pressed", btn.dataset.setTheme === mode ? "true" : "false");
     }
   };
-  const currentTheme = document.documentElement.getAttribute("data-theme") === "modern" ? "modern" : "classic";
+  const currentTheme = normalizeTheme(document.documentElement.getAttribute("data-theme"));
   syncThemeButtons(currentTheme);
   for (const btn of themeButtons) {
     btn.addEventListener("click", () => {
-      const mode = btn.dataset.setTheme === "modern" ? "modern" : "classic";
+      const mode = normalizeTheme(btn.dataset.setTheme);
       document.documentElement.setAttribute("data-theme", mode);
       try {
         localStorage.setItem("recipe-theme", mode);
@@ -1573,6 +1916,12 @@ APP_JS = """\
       syncThemeButtons(mode);
     });
   }
+
+  document.addEventListener("click", (e) => {
+    const cell = e.target.closest(".concise-table.is-interactive td:not(.concise-spacer)");
+    if (!cell) return;
+    cell.classList.toggle("is-done");
+  });
 
   const searchInput = document.getElementById("recipe-search");
   const clearBtn = document.getElementById("clear-search");

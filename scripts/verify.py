@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import re
+import subprocess
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -43,6 +44,68 @@ class LinkAndTextValidator(HTMLParser):
             self.raw_text_errors.append(f"Unescaped angle bracket in text: {data!r}")
 
 
+class ConciseTableValidator(HTMLParser):
+    def __init__(self, source_name: str) -> None:
+        super().__init__(convert_charrefs=False)
+        self.source_name = source_name
+        self.tables: list[tuple[int, int]] = []
+        self._in_table = False
+        self._cur_rows: list[tuple[bool, list[tuple[int, int]]]] = []
+        self._cur_tr_banner = False
+        self._cur_tr_cells: list[tuple[int, int]] | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attr_map = dict(attrs)
+        cls = (attr_map.get("class") or "").split()
+        if tag == "table" and "concise-table" in cls:
+            assert_true(not self._in_table, f"Nested concise-table in {self.source_name}")
+            self._in_table = True
+            self._cur_rows = []
+        elif self._in_table and tag == "tr":
+            self._cur_tr_banner = "concise-banner" in cls
+            self._cur_tr_cells = []
+        elif self._in_table and tag == "td" and self._cur_tr_cells is not None:
+            rs = int(attr_map.get("rowspan") or "1")
+            cs = int(attr_map.get("colspan") or "1")
+            self._cur_tr_cells.append((rs, cs))
+
+    def handle_endtag(self, tag: str) -> None:
+        if self._in_table and tag == "tr" and self._cur_tr_cells is not None:
+            self._cur_rows.append((self._cur_tr_banner, self._cur_tr_cells))
+            self._cur_tr_cells = None
+        elif self._in_table and tag == "table":
+            banners = [cells for is_b, cells in self._cur_rows if is_b]
+            grid_rows = [cells for is_b, cells in self._cur_rows if not is_b]
+            assert_true(len(grid_rows) > 0, f"Empty concise-table in {self.source_name}")
+
+            occupied: set[tuple[int, int]] = set()
+            max_r = len(grid_rows) - 1
+            max_c = -1
+            for r_idx, row_cells in enumerate(grid_rows):
+                c_idx = 0
+                for rs, cs in row_cells:
+                    while (r_idx, c_idx) in occupied:
+                        c_idx += 1
+                    assert_true(r_idx + rs - 1 <= max_r, f"Rowspan overflows table bottom in {self.source_name}")
+                    for rr in range(r_idx, r_idx + rs):
+                        for cc in range(c_idx, c_idx + cs):
+                            assert_true((rr, cc) not in occupied, f"Overlapping cells at ({rr},{cc}) in {self.source_name}")
+                            occupied.add((rr, cc))
+                    max_c = max(max_c, c_idx + cs - 1)
+                    c_idx += cs
+
+            total_cols = max_c + 1
+            assert_true(2 <= total_cols <= 7, f"Concise table width {total_cols} out of [2, 7] in {self.source_name}")
+            for rr in range(len(grid_rows)):
+                for cc in range(total_cols):
+                    assert_true((rr, cc) in occupied, f"Uncovered gap at ({rr},{cc}) in {self.source_name}")
+            for b_cells in banners:
+                assert_true(b_cells == [(1, total_cols)], f"Invalid banner colspan {b_cells} (expected {total_cols}) in {self.source_name}")
+
+            self.tables.append((len(grid_rows), total_cols))
+            self._in_table = False
+
+
 def assert_true(cond: bool, msg: str) -> None:
     if not cond:
         raise AssertionError(msg)
@@ -66,7 +129,7 @@ def main() -> None:
             assert_true("## Ingredients" in txt, f"No ## Ingredients in {p}")
             assert_true("## Instructions" in txt, f"No ## Instructions in {p}")
             ing_block = txt.split("## Ingredients", 1)[1].split("## Instructions", 1)[0].strip()
-            inst_block = txt.split("## Instructions", 1)[1].split("## Notes", 1)[0].strip()
+            inst_block = re.split(r"^## (?:Notes|Concise)\b", txt.split("## Instructions", 1)[1], maxsplit=1, flags=re.M)[0].strip()
             assert_true("- " in ing_block, f"Empty ingredients in {p}")
             assert_true(len(inst_block) > 10, f"Empty/too-short instructions in {p}")
             assert_true("SEE BACK SIDE OF CARD" not in txt, f"Unmerged card text in {p}")
@@ -285,6 +348,65 @@ def main() -> None:
             if link.startswith("mailto:"):
                 assert_true(link.startswith("mailto:recipes@plona.family"), f"Unexpected mailto target in {hp}: {link}")
                 assert_true("+" not in link, f"Found '+' in mailto link (expected %20) in {hp}: {link}")
+
+    # Concise theme, pre-## Concise immutability, ingredient completeness, & HTML table tiling checks
+    for p in md_files:
+        rel_md = p.relative_to(ROOT).as_posix()
+        txt = p.read_text(encoding="utf-8")
+        orig_res = subprocess.run(
+            ["git", "-C", str(ROOT), "show", f"5228a9d:{rel_md}"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        orig_txt = orig_res.stdout
+        if "Missing: true" in txt:
+            assert_true("## Concise" not in txt, f"Missing recipe should not have ## Concise: {rel_md}")
+            assert_true(txt.rstrip("\n") == orig_txt.rstrip("\n"), f"Missing recipe modified: {rel_md}")
+        else:
+            assert_true("\n## Concise\n" in txt, f"Complete recipe missing ## Concise section: {rel_md}")
+            pre_part, concise_part = txt.split("\n## Concise\n", 1)
+            assert_true(
+                pre_part.rstrip("\n") == orig_txt.rstrip("\n"),
+                f"Content above ## Concise was altered in {rel_md}",
+            )
+            orig_ing_block = orig_txt.split("## Ingredients", 1)[1].split("## Instructions", 1)[0]
+            orig_ings = [ln for ln in orig_ing_block.splitlines() if ln.strip().startswith("- ")]
+            concise_ings = [ln for ln in concise_part.splitlines() if ln.lstrip().startswith("- ")]
+            assert_true(
+                len(concise_ings) >= len(orig_ings),
+                f"{rel_md}: Concise has {len(concise_ings)} ingredients < original {len(orig_ings)}",
+            )
+
+    for page in html_files:
+        if page.relative_to(ROOT).as_posix() == "recipes/index.html":
+            continue
+        page_html = page.read_text(encoding="utf-8")
+        assert_true(
+            'data-set-theme="concise"' in page_html,
+            f"{page.relative_to(ROOT)} missing Concise theme toggle button",
+        )
+
+    complete_html_tables = 0
+    missing_html_tables = 0
+    for rpage in sorted((ROOT / "recipes").glob("*/*/index.html")):
+        rhtml = rpage.read_text(encoding="utf-8")
+        tv = ConciseTableValidator(str(rpage.relative_to(ROOT)))
+        tv.feed(rhtml)
+        tv.close()
+        if '<article class="recipe-card is-missing">' in rhtml:
+            assert_true(len(tv.tables) == 0, f"Missing card {rpage.relative_to(ROOT)} should have 0 concise tables")
+            missing_html_tables += 1
+        else:
+            assert_true(len(tv.tables) == 1, f"Complete recipe {rpage.relative_to(ROOT)} should have 1 concise table, found {len(tv.tables)}")
+            complete_html_tables += 1
+    assert_true(complete_html_tables == 144, f"Expected 144 complete recipe tables, found {complete_html_tables}")
+    assert_true(missing_html_tables == 4, f"Expected 4 missing recipe pages, found {missing_html_tables}")
+
+    all_tv = ConciseTableValidator("all/index.html")
+    all_tv.feed(all_html)
+    all_tv.close()
+    assert_true(len(all_tv.tables) == 144, f"Expected 144 concise tables in all/index.html, found {len(all_tv.tables)}")
 
     print(f"ALL VERIFICATION CHECKS PASSED: {len(md_files)} recipes ({complete_count} complete, {missing_count} missing), {len(html_files)} HTML pages, 0 broken links.")
 

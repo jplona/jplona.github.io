@@ -27,3 +27,29 @@ FROSTING: In small saucepan combine chocolate & sweetened condensed milk. Cook &
 
 ## Notes
 Grandma's card omits the butter measurement from the ingredient list (and skips adding the egg & vanilla in the directions) — standard Chocolate Cherry Thumbprint recipes of this type use 1/2 cup butter.
+
+## Concise
+prep: Preheat oven to 350°F; use ungreased cookie sheet
+> bake 350°F | ~10 min
+  > spoon 1 tsp frosting | over each cherry | (spread to cover)
+    > 1" balls 2" apart, | press thumbprint, | place cherry in center
+      > beat until | well mixed
+        > beat in
+          > beat butter till soft, | add sugar & beat well
+            - [1/2 cup Butter — omitted on card]
+            - 1 cup Sugar
+          - 1 Egg
+          - 1 1/2 tsp Vanilla
+        > stir together
+          - 1 1/2 cups all-purpose flour
+          - 1/2 cup Unsweetened Cocoa Powder
+          - 1/4 tsp Salt
+          - 1/4 tsp Baking Powder
+          - 1/4 tsp Baking Soda
+      > drain cherries & | reserve juice
+        - 10 oz jar Maraschino Cherries
+    > stir in 4 tsp | reserved cherry juice | (more to thin if needed)
+      > melt & stir | over low heat
+        - 1 cup Semisweet Chocolate pieces
+        - 1/2 cup Sweetened Condensed Milk
+finish: Remove & cool; makes about 36 to 40 cookies

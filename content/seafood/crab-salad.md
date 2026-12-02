@@ -17,3 +17,12 @@ Missing: false
 
 ## Instructions
 Toss all ingredients together lightly.
+
+## Concise
+> toss together | lightly
+  - 10 Imitation Crab Legs
+  - 1/2 Head Shredded Lettuce
+  - 3 Ribs Celery, diced
+  - 2 Eggs, hard-boiled & chopped
+  - 5 tbsp Mayonnaise
+  - Lowry Seasoning, optional

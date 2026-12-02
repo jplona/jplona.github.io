@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-meats">Meats</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>
@@ -72,6 +72,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table is-interactive"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Use heavy dutch oven (or bake covered at 325°F)</td></tr><tr><td class="concise-ing">4 Lamb Shanks (3 1/2 to 4#)</td><td class="concise-step" rowspan="2">rub shanks</td><td class="concise-step" rowspan="3">coat well</td><td class="concise-step" rowspan="5">sear in hot oil,<br>brown onions,<br>pour off fat</td><td class="concise-step" rowspan="9">cover &amp; simmer<br>(or bake 325°F)<br>1 1/2 hrs</td><td class="concise-step" rowspan="11">simmer until<br>veg tender<br>30 min</td></tr><tr><td class="concise-ing">2 Cloves Garlic, thinly sliced</td></tr><tr><td class="concise-ing">3 tbsp Flour</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 tbsp Vegetable Oil</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">2 tbsp Onions, diced</td></tr><tr><td class="concise-ing">1 1/2 cup Tomato Juice</td><td class="concise-spacer" rowspan="4" colspan="3"></td></tr><tr><td class="concise-ing">1/2 Cup Lemon Juice</td></tr><tr><td class="concise-ing">1/3 tsp Pepper</td></tr><tr><td class="concise-ing">1/2 Bay Leaf</td></tr><tr><td class="concise-ing">3 cup Diced Vegetables: Onions, Carrots, Celery, Turnips &amp; Tomatoes, Grn Peppers</td><td class="concise-spacer" rowspan="2" colspan="4"></td></tr><tr><td class="concise-ing">1/2 cup Water</td></tr></tbody></table></div></div>
   </article>
     <div class="recipe-feedback no-print"><a class="btn-secondary" href="mailto:recipes@plona.family?subject=Recipe%20correction%3A%20Lamb%20Shanks&amp;body=Recipe%3A%20Lamb%20Shanks%0D%0APage%3A%20https%3A%2F%2Frecipes.plona.family%2Frecipes%2Fmeats%2Flamb-shanks%2F%0D%0A%0D%0AWhat%20should%20be%20corrected%20or%20updated%3F%0D%0A%0D%0A">Send a Correction</a><a class="btn-secondary" href="mailto:recipes@plona.family?subject=New%20family%20recipe%20submission&amp;body=Recipe%20Title%3A%20%0D%0ACategory%20%28e.g.%2C%20Cookies%2C%20Pies%2C%20Soups%29%3A%20%0D%0AFrom%20the%20kitchen%20of%20%2F%20Source%3A%20%0D%0APrep%20Time%20%26%20Servings%20%28optional%29%3A%20%0D%0A%0D%0AIngredients%3A%0D%0A-%20%0D%0A%0D%0AInstructions%3A%0D%0A%0D%0A%0D%0AFamily%20notes%20or%20memories%20%28optional%20%E2%80%94%20feel%20free%20to%20attach%20a%20photo%20too%21%29%3A%0D%0A">Submit a Recipe</a></div>
   </main>

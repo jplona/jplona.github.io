@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-seafood">Seafood</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>
@@ -68,6 +68,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table is-interactive"><tbody><tr><td class="concise-ing">10 Imitation Crab Legs</td><td class="concise-step" rowspan="6">toss together<br>lightly</td></tr><tr><td class="concise-ing">1/2 Head Shredded Lettuce</td></tr><tr><td class="concise-ing">3 Ribs Celery, diced</td></tr><tr><td class="concise-ing">2 Eggs, hard-boiled &amp; chopped</td></tr><tr><td class="concise-ing">5 tbsp Mayonnaise</td></tr><tr><td class="concise-ing">Lowry Seasoning, optional</td></tr></tbody></table></div></div>
   </article>
     <div class="recipe-feedback no-print"><a class="btn-secondary" href="mailto:recipes@plona.family?subject=Recipe%20correction%3A%20Crab%20Salad&amp;body=Recipe%3A%20Crab%20Salad%0D%0APage%3A%20https%3A%2F%2Frecipes.plona.family%2Frecipes%2Fseafood%2Fcrab-salad%2F%0D%0A%0D%0AWhat%20should%20be%20corrected%20or%20updated%3F%0D%0A%0D%0A">Send a Correction</a><a class="btn-secondary" href="mailto:recipes@plona.family?subject=New%20family%20recipe%20submission&amp;body=Recipe%20Title%3A%20%0D%0ACategory%20%28e.g.%2C%20Cookies%2C%20Pies%2C%20Soups%29%3A%20%0D%0AFrom%20the%20kitchen%20of%20%2F%20Source%3A%20%0D%0APrep%20Time%20%26%20Servings%20%28optional%29%3A%20%0D%0A%0D%0AIngredients%3A%0D%0A-%20%0D%0A%0D%0AInstructions%3A%0D%0A%0D%0A%0D%0AFamily%20notes%20or%20memories%20%28optional%20%E2%80%94%20feel%20free%20to%20attach%20a%20photo%20too%21%29%3A%0D%0A">Submit a Recipe</a></div>
   </main>

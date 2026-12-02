@@ -23,3 +23,22 @@ Line cupcake pans with liners. Place a vanilla wafer in bottom of each liner. In
 
 ## Notes
 Option: Use 48 (1 3/4") liners for Bon Bons.
+
+## Concise
+prep: Preheat oven
+> chill
+  > top w/ spoonful | filling & 1 tsp nuts
+    > bake 15–20 min | until set
+      > fill liners | 3/4 full
+        > line cupcake pans; | wafer in each bottom
+          - 24 cupcake liners ( 2 1/2")
+          - 24 Vanilla Wafers
+        > beat in small bowl | until light & fluffy
+          - 16 oz. Cream Cheese, softened
+          - 3/4 cup Sugar
+          - 2 Eggs
+          - 1 tbsp Lemon Juice
+          - 1 tsp Vanilla
+    - 20 oz can Cherry or Blueberry Filling
+    - 1/2 cup sliced Nuts, optional
+finish: Option: Use 48 (1 3/4") liners for Bon Bons

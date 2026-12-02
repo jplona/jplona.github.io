@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-poultry">Poultry</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>

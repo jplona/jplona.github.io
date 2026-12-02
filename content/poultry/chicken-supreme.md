@@ -17,3 +17,17 @@ Missing: false
 
 ## Instructions
 Season chicken with salt, pepper, garlic salt & a few dashes of hot sauce. Mix all ingredients together. Pour over chicken in flat casserole. Bake at 350F for 1 1/2 hrs. Serve over noodles or rice.
+
+## Concise
+prep: Preheat oven to 350°F
+> bake 350°F | 1 1/2 hrs
+  > pour over chicken | in flat casserole
+    > season chicken
+      - 6 Chicken Breasts, boned & skinned
+      - Salt & Pepper, Garlic Salt
+      - Hot Sauce to taste
+    > mix
+      - 1 can Mushroom Soup
+      - 1 Sml Can Mushrooms with juice
+      - 1 cup Sour Cream
+finish: Serve over noodles or rice

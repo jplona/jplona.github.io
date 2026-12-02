@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -25,7 +25,7 @@
       <a class="nav-back" href="/">&larr; Back to Search</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" onclick="window.print()">Print All</button>
     </div>
   </nav>
@@ -82,6 +82,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Soften cream cheese</td></tr><tr><td class="concise-ing">2 - 8 oz pkgs. Cream Cheese</td><td class="concise-step" rowspan="2">mix until<br>well blended</td><td class="concise-step" rowspan="7">add &amp; mix well</td><td class="concise-step" rowspan="7">chill</td><td class="concise-step" rowspan="8">shape into ball<br>&amp; roll in</td></tr><tr><td class="concise-ing">2 cups (8 ozs) Sharp Cheddar cheese, shredded</td></tr><tr><td class="concise-ing">1 tbsp Pimiento, chopped</td><td class="concise-spacer" rowspan="5"></td></tr><tr><td class="concise-ing">1 tbsp Onion, chopped</td></tr><tr><td class="concise-ing">1 tbsp Green Pepper, chopped</td></tr><tr><td class="concise-ing">2 tsp Worcestershire Sauce</td></tr><tr><td class="concise-ing">1 tsp Lemon Juice</td></tr><tr><td class="concise-ing">Finely chopped Pecans</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-appetizers-pineapple-cheese-ball">
     <header class="card-header">
       <div class="card-top">
@@ -118,6 +119,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 lrg Philadelphia Cream Cheese</td><td class="concise-step" rowspan="5">mix together</td><td class="concise-step" rowspan="6">form into ball<br>&amp; roll in</td><td class="concise-step" rowspan="6">cover &amp; chill<br>until solid</td></tr><tr><td class="concise-ing">1 sml Philadelphia Cream Cheese</td></tr><tr><td class="concise-ing">1 tbsp Green Onions, finely chopped</td></tr><tr><td class="concise-ing">1 tbsp Green Pepper, finely chopped</td></tr><tr><td class="concise-ing">1 sml can Crushed Pineapple, thoroughly drained</td></tr><tr><td class="concise-ing">Chopped Pecans</td><td class="concise-step">grind</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Serve on crackers</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-appetizers-spinach-dip">
     <header class="card-header">
       <div class="card-top">
@@ -153,6 +155,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 envelope Lipton Veg. Soup Mix</td><td class="concise-step" rowspan="5">combine in<br>medium bowl</td><td class="concise-step" rowspan="5">chill<br>at least 2 hrs</td></tr><tr><td class="concise-ing">8 oz Sour Cream, light or reg.</td></tr><tr><td class="concise-ing">1 cup Mayo, light or reg.</td></tr><tr><td class="concise-ing">10 oz pkg. frozen Spinach, chopped</td></tr><tr><td class="concise-ing">8 oz water Chestnuts, drain &amp; chop</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Serve with your favorite dippers</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-appetizers-spinach-dip-fat-free">
     <header class="card-header">
       <div class="card-top">
@@ -189,6 +192,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 pkg fat free Original Ranch Mix</td><td class="concise-step" rowspan="4">mix together</td><td class="concise-step" rowspan="5">fill bread cavity<br>&amp; serve w/ cubes</td></tr><tr><td class="concise-ing">1 pint fat free Sour Cream</td></tr><tr><td class="concise-ing">10 oz Frozen Spinach, thaw &amp; drain.</td></tr><tr><td class="concise-ing">8 oz can Water Chestnuts, chopped</td></tr><tr><td class="concise-ing">1 small round Pumpernickel Bread</td><td class="concise-step">hollow center;<br>save &amp; cube<br>removed bread</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-appetizers-vegetable-pizza">
     <header class="card-header">
       <div class="card-top">
@@ -235,6 +239,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 400°F</td></tr><tr class="concise-banner concise-prep"><td colspan="6">Grease jelly roll pan with margarine</td></tr><tr><td class="concise-ing">2 Tubes Crescent Rolls</td><td class="concise-step">spread in pan</td><td class="concise-step">bake 400°F<br>10–15 min<br>until golden;<br>cool</td><td class="concise-step" rowspan="4">spread dip on<br>cool crust</td><td class="concise-step" rowspan="8">spread veggies<br>over dip</td><td class="concise-step" rowspan="9">top w/<br>cauliflower &amp;<br>broccoli</td></tr><tr><td class="concise-ing">1 Cup Hellman&#x27;s Mayo</td><td class="concise-step" rowspan="3" colspan="2">blend</td></tr><tr><td class="concise-ing">8 oz Cream Cheese</td></tr><tr><td class="concise-ing">1 pkg Hidden Valley Dry Mix</td></tr><tr><td class="concise-ing">1/2 Green Pepper</td><td class="concise-step" rowspan="2" colspan="3">cut into<br>small pieces</td></tr><tr><td class="concise-ing">Cucumber with skin</td></tr><tr><td class="concise-ing">Carrots &amp; Radishes, grated</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">Cheddar Cheese, finely grated</td></tr><tr><td class="concise-ing">Cauliflower &amp; Broccoli</td><td class="concise-step" colspan="4">cut into<br>small pieces</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Cut into serving pieces or use as appetizers</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-beverages-peach-colada">
     <header class="card-header">
       <div class="card-top">
@@ -271,6 +276,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 Lg, very ripe Peaches, less pits</td><td class="concise-step" rowspan="5">blend until<br>smooth</td><td class="concise-step" rowspan="6">serve in tall<br>glasses &amp;<br>garnish (optional)</td></tr><tr><td class="concise-ing">1/4 cup Mandarin Orange, drained</td></tr><tr><td class="concise-ing">2 cups Ice</td></tr><tr><td class="concise-ing">1/4 cup Unsweetened Coconut Milk</td></tr><tr><td class="concise-ing">2 tbsp Orange Juice concentrate</td></tr><tr><td class="concise-ing">Fresh Peaches for Garnish</td><td class="concise-spacer"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-breads-and-rolls-banana-bread">
     <header class="card-header">
       <div class="card-top">
@@ -311,6 +317,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr class="concise-banner concise-prep"><td colspan="6">Grease &amp; flour 4&quot; x 12&quot; loaf pan</td></tr><tr><td class="concise-ing">1/4 cup Margarine</td><td class="concise-step" rowspan="3">cream</td><td class="concise-step" rowspan="5">add</td><td class="concise-step" rowspan="8">add</td><td class="concise-step" rowspan="9">stir in</td><td class="concise-step" rowspan="9">pour into pan;<br>bake 350°F<br>50–60 min</td></tr><tr><td class="concise-ing">1/4 cup Crisco</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">2 lg or 3 med Eggs</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 - 3 Bananas</td><td class="concise-step">break into pcs</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Baking Soda</td></tr><tr><td class="concise-ing">Pinch of Salt</td></tr><tr><td class="concise-ing">1 cup Walnuts</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="6">Yield: 1 loaf</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-breads-and-rolls-challah">
     <header class="card-header">
       <div class="card-top">
@@ -351,6 +358,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Grease bowl &amp; baking sheet; lightly flour work surface</td></tr><tr><td class="concise-ing">2 pkgs Active Dry Yeast ( 5 tbsp)</td><td class="concise-step" rowspan="3">dissolve yeast,<br>add honey &amp;<br>stand 5–10 min</td><td class="concise-step" rowspan="9">add &amp; mix</td><td class="concise-step" rowspan="10">stir until<br>mixture holds</td><td class="concise-step" rowspan="11">add, knead ~10 min;<br>rise 1 1/2 hrs;<br>punch &amp; rest 10 min</td><td class="concise-step" rowspan="11">halve, braid 3<br>strands on sheet;<br>cover &amp; rise ~45 min</td><td class="concise-step" rowspan="12">brush &amp; bake<br>preheated 350°F<br>35 min</td></tr><tr><td class="concise-ing">1/2 cup Warm Water</td></tr><tr><td class="concise-ing">1 tsp Honey</td></tr><tr><td class="concise-ing">1 1/2 cups Warm Water (remaining)</td><td class="concise-spacer" rowspan="6"></td></tr><tr><td class="concise-ing">1/2 cup minus 1 tsp Honey (remaining)</td></tr><tr><td class="concise-ing">4 Eggs</td></tr><tr><td class="concise-ing">1/2 cup Oil</td></tr><tr><td class="concise-ing">1 tbsp Kosher Salt</td></tr><tr><td class="concise-ing">3 cups Flour</td></tr><tr><td class="concise-ing">5 cups Flour (remaining)</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">2 cups Raisins</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">1 Egg beaten with 1/4 cup water (for Egg Wash)</td><td class="concise-spacer" colspan="5"></td></tr><tr class="concise-banner concise-finish"><td colspan="7">Done when hollow sound is heard when tapped</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-breads-and-rolls-drop-biscuits">
     <header class="card-header">
       <div class="card-top">
@@ -388,6 +396,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 425°F</td></tr><tr><td class="concise-ing">6 3/4 cup Unbleached Flour</td><td class="concise-step" rowspan="4">whisk dry</td><td class="concise-step" rowspan="5">work w/ hands to<br>oatmeal consistency</td><td class="concise-step" rowspan="6">mix in</td><td class="concise-step" rowspan="8">drop, brush &amp;<br>bake 425°F<br>10–12 min</td></tr><tr><td class="concise-ing">3 Tbsp Baking Powder</td></tr><tr><td class="concise-ing">3 Tbsp Sugar</td></tr><tr><td class="concise-ing">1 Tbsp Kosher Salt</td></tr><tr><td class="concise-ing">2 Sticks + 5 Tbsp cold Butter, chop</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 1/2 cup Buttermilk</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-step" rowspan="2" colspan="3">beat for<br>egg wash</td></tr><tr><td class="concise-ing">1 Tbsp Milk</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Optional: divide dough in half &amp; add chives to make 1 dozen</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cakes-amazin-raisin-cake">
     <header class="card-header">
       <div class="card-top">
@@ -430,6 +439,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr class="concise-banner concise-prep"><td colspan="4">Grease &amp; flour two 9&quot; round baking pans</td></tr><tr><td class="concise-ing">3 cups unsifted Flour</td><td class="concise-step" rowspan="10">beat on low<br>2 min, scraping<br>bowl frequently</td><td class="concise-step" rowspan="13">stir in</td><td class="concise-step" rowspan="13">pour into pans;<br>bake 350°F<br>45 min</td></tr><tr><td class="concise-ing">2 cups Sugar</td></tr><tr><td class="concise-ing">1 cup Hellmann&#x27;s Mayonnaise</td></tr><tr><td class="concise-ing">1/3 cup Milk</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">2 tsp Baking Soda</td></tr><tr><td class="concise-ing">1 1/2 tsp Ground Cinnamon</td></tr><tr><td class="concise-ing">1/2 tsp Ground Nutmeg</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Ground Cloves</td></tr><tr><td class="concise-ing">3 cups Apples, Peeled &amp; chopped</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1 cup Seedless Raisins</td></tr><tr><td class="concise-ing">1/2 cup Walnuts, coarsely chopped</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Done when toothpick in center comes out clean; frost with whipped cream or frosting</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cakes-caramel-apple-cake">
     <header class="card-header">
       <div class="card-top">
@@ -468,6 +478,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F</td></tr><tr class="concise-banner concise-prep"><td colspan="7">Have ungreased 9x9x2&quot; pan ready</td></tr><tr><td class="concise-ing">1 1/2 cup Original Bisquick</td><td class="concise-step" rowspan="2">mix</td><td class="concise-step" rowspan="3">stir until<br>blended</td><td class="concise-step" rowspan="3">pour into<br>ungreased<br>9x9x2&quot; pan</td><td class="concise-step" rowspan="5">top w/ apples<br>&amp; sprinkle</td><td class="concise-step" rowspan="7">sprinkle<br>over apples</td><td class="concise-step" rowspan="8">pour water over<br>&amp; bake 350°F<br>50–60 min</td></tr><tr><td class="concise-ing">2/3 cup Granulated Sugar</td></tr><tr><td class="concise-ing">1/2 cup Milk</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 cups Apples, peeled &amp; sliced</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">1 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1/4 cup Packed Brown Sugar</td><td class="concise-step" rowspan="2" colspan="4">mix</td></tr><tr><td class="concise-ing">1/2 tsp Ground Cinnamon</td></tr><tr><td class="concise-ing">1 cup Boiling Water</td><td class="concise-spacer" colspan="5"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cakes-cheese-cake">
     <header class="card-header">
       <div class="card-top">
@@ -514,6 +525,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 325°F</td></tr><tr><td class="concise-ing">24 oz Philadelphia Cr. Cheese</td><td class="concise-step">cream</td><td class="concise-step" rowspan="2">add 1 at a time</td><td class="concise-step" rowspan="4">add &amp; mix</td><td class="concise-step" rowspan="7">pour into crust;<br>bake 325°F<br>40 min</td><td class="concise-step" rowspan="10">spread on warm<br>cake &amp; bake<br>475°F<br>5–10 min</td></tr><tr><td class="concise-ing">7 - 8 Eggs</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 cup Sugar</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 1/3 tsp Vanilla</td></tr><tr><td class="concise-ing">1 1/2 CUP Graham Cracker Crumbs</td><td class="concise-step" rowspan="3">mix crust</td><td class="concise-step" rowspan="3" colspan="2">line bottom &amp;<br>1/2&quot; up sides of<br>9 x 13&quot; pan</td></tr><tr><td class="concise-ing">1/2 stick Butter</td></tr><tr><td class="concise-ing">2 tbsp Sugar</td></tr><tr><td class="concise-ing">1 1/2 pints Sour Cream</td><td class="concise-step" rowspan="3" colspan="4">mix topping</td></tr><tr><td class="concise-ing">6 tbsp Sugar</td></tr><tr><td class="concise-ing">1 1/2 tsp Vanilla</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cakes-pineapple-upside-down-cake">
     <header class="card-header">
       <div class="card-top">
@@ -553,6 +565,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr class="concise-banner concise-prep"><td colspan="6">Have ungreased 13x9&quot; pan ready</td></tr><tr><td class="concise-ing">1/2 cup Butter or Margarine</td><td class="concise-step">melt in<br>13x9&quot; pan</td><td class="concise-step" rowspan="2">sprinkle evenly</td><td class="concise-step" rowspan="3">arrange on<br>brown sugar</td><td class="concise-step" rowspan="4">place cut-side up<br>in slice centers</td><td class="concise-step" rowspan="5">pour batter over;<br>bake 350°F<br>40 min</td></tr><tr><td class="concise-ing">1 cup firmly packed Brown Sugar</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">20 oz Can Pineapple slices, drained</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">Maraschino Cherries, drain &amp; halve</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">1 pkg Duncan Hines Moist Deluxe Pineapple Supreme Cake Mix</td><td class="concise-step" colspan="4">prepare per<br>Basic Recipe</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Done when toothpick in center comes out clean; cool 5 min in pan, then invert onto plate</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Duncan Hines Moist Deluxe Yellow Cake Mix may also be used.</p>
+        </aside></div>
   </article><article class="recipe-card" id="recipe-cakes-sour-cream-coffee-cake">
     <header class="card-header">
       <div class="card-top">
@@ -597,6 +614,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Grease &amp; flour tube or bundt pan</td></tr><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 sticks Margarine</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="4">beat in</td><td class="concise-step" rowspan="9">alternate dry<br>&amp; sour cream</td><td class="concise-step" rowspan="12">layer 1/3 batter,<br>1/2 nut mix,<br>1/3 batter,<br>1/2 nut mix,<br>rest of batter</td><td class="concise-step" rowspan="12">bake 350°F<br>45 min</td></tr><tr><td class="concise-ing">1 1/4 cups Sugar</td></tr><tr><td class="concise-ing">2 Eggs</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 tsp. Vanilla</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="4" colspan="2">mix dry</td></tr><tr><td class="concise-ing">1 tsp. Baking Powder</td></tr><tr><td class="concise-ing">1/2 tsp. Soda</td></tr><tr><td class="concise-ing">1/2 tsp. Salt</td></tr><tr><td class="concise-ing">1 cup Sour Cream</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">3/4 cups chopped Nuts</td><td class="concise-step" rowspan="3" colspan="3">mix well</td></tr><tr><td class="concise-ing">4 tbsp. Sugar</td></tr><tr><td class="concise-ing">1 tsp. Cinnamon</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Sprinkle with confectionary sugar as desired</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-beef-or-pork-rub">
     <header class="card-header">
       <div class="card-top">
@@ -635,6 +653,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 tsp Garlic Powder</td><td class="concise-step" rowspan="8">combine</td></tr><tr><td class="concise-ing">1 tsp Fennel Seed, crushed</td></tr><tr><td class="concise-ing">1/2 tsp Thyme</td></tr><tr><td class="concise-ing">2 tsp Black Pepper</td></tr><tr><td class="concise-ing">1 tbsp Paprika</td></tr><tr><td class="concise-ing">1/2 tsp Oregano</td></tr><tr><td class="concise-ing">1/2 tsp Cayenne Pepper</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Wash meat &amp; pat dry; lightly oil surface; rub in 1–2 tbsp per lb &amp; refrigerate 1+ hr before cooking</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-chunky-tomato-salsa">
     <header class="card-header">
       <div class="card-top">
@@ -669,6 +688,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 cup Grape Tomatoes, quartered</td><td class="concise-step" rowspan="4">combine in<br>small bowl</td></tr><tr><td class="concise-ing">1 tbsp Red Onion, finely minced</td></tr><tr><td class="concise-ing">1 Jalapeno Chile, seed &amp; finely mince</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Makes 4 servings as garnish</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-dill-mayonnaise">
     <header class="card-header">
       <div class="card-top">
@@ -706,6 +726,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 lg Egg, room temp.</td><td class="concise-step" rowspan="4">combine in<br>food processor<br>or blender</td><td class="concise-step" rowspan="5">with motor running,<br>add in slow steady<br>stream until<br>emulsified</td><td class="concise-step" rowspan="6">season to taste</td><td class="concise-step" rowspan="7">stir in<br>by hand</td></tr><tr><td class="concise-ing">1 Yolk from a hard-cooked Egg</td></tr><tr><td class="concise-ing">1 tsp Dijon Mustard</td></tr><tr><td class="concise-ing">2 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1 cup Olive or Canola Oil</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">Salt &amp; Pepper to taste</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Dill, finely chopped</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Store in refrigerator up to 5 days</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-fish-rub">
     <header class="card-header">
       <div class="card-top">
@@ -744,6 +765,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 tsp grated Lemon Zest</td><td class="concise-step" rowspan="8">combine</td></tr><tr><td class="concise-ing">1 tsp Garlic Powder</td></tr><tr><td class="concise-ing">1 tsp Tarragon</td></tr><tr><td class="concise-ing">1 tsp Basil</td></tr><tr><td class="concise-ing">2 tsp Black Pepper</td></tr><tr><td class="concise-ing">1/2 tsp Cayenne Pepper</td></tr><tr><td class="concise-ing">1 tbsp Paprika</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Wash fish &amp; pat dry; lightly coat with clarified butter; rub in 1–2 tbsp per lb &amp; refrigerate 1+ hr before cooking</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-lamb-rub">
     <header class="card-header">
       <div class="card-top">
@@ -784,6 +806,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 tsp Garlic Powder</td><td class="concise-step" rowspan="10">combine</td></tr><tr><td class="concise-ing">1 tsp Fennel Seed, crushed</td></tr><tr><td class="concise-ing">1 tsp Oregano</td></tr><tr><td class="concise-ing">1 tsp Basil</td></tr><tr><td class="concise-ing">1/2 tsp Thyme</td></tr><tr><td class="concise-ing">2 tsp Black Pepper</td></tr><tr><td class="concise-ing">1/2 tsp Cayenne Pepper</td></tr><tr><td class="concise-ing">1 tbsp Paprika</td></tr><tr><td class="concise-ing">2 tsp Rosemary</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Wash meat &amp; pat dry; lightly oil surface; rub in 1–2 tbsp per lb &amp; refrigerate 1+ hr</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-mango-salsa">
     <header class="card-header">
       <div class="card-top">
@@ -821,6 +844,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 Mango, ripe, pitted, peeled, diced</td><td class="concise-step" rowspan="7">combine in<br>nonreactive bowl</td><td class="concise-step" rowspan="7">chill 1 hr</td></tr><tr><td class="concise-ing">1/4 red or sweet Onion, diced</td></tr><tr><td class="concise-ing">1 Jalapeno Pepper, minced</td></tr><tr><td class="concise-ing">2 tbsp Lime Juice</td></tr><tr><td class="concise-ing">2 tbsp Cilantro, minced</td></tr><tr><td class="concise-ing">1/4 tsp Cumin, ground</td></tr><tr><td class="concise-ing">Salt to taste</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Serve with grilled fish, poultry, or meat</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-poultry-rub">
     <header class="card-header">
       <div class="card-top">
@@ -860,6 +884,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 tsp Garlic Powder</td><td class="concise-step" rowspan="9">combine</td></tr><tr><td class="concise-ing">1 tsp Marjoram</td></tr><tr><td class="concise-ing">2 tsp Tarragon</td></tr><tr><td class="concise-ing">1/2 tsp Sage</td></tr><tr><td class="concise-ing">1/2 tsp Thyme</td></tr><tr><td class="concise-ing">2 tsp Black Pepper</td></tr><tr><td class="concise-ing">1/2 tsp Cayenne</td></tr><tr><td class="concise-ing">1 tbsp Paprika</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Wash poultry &amp; pat dry; lightly oil surface; rub in 1–2 tbsp per lb &amp; refrigerate 1+ hr before cooking</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-tangy-barbecue-sauce">
     <header class="card-header">
       <div class="card-top">
@@ -907,6 +932,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Cut small square of cheesecloth &amp; string</td></tr><tr><td class="concise-ing">1/4 cup Pickling Spice</td><td class="concise-step">tie in cheesecloth<br>w/ string</td><td class="concise-step" rowspan="17">add to large kettle<br>&amp; simmer 1 1/2 hrs</td><td class="concise-step" rowspan="17">remove<br>cheesecloth</td></tr><tr><td class="concise-ing">1 Qt Cider Vinegar</td><td class="concise-spacer" rowspan="16"></td></tr><tr><td class="concise-ing">2 cups Water</td></tr><tr><td class="concise-ing">2 cups Sugar</td></tr><tr><td class="concise-ing">15 oz Tomato Sauce</td></tr><tr><td class="concise-ing">14 oz bottle Catsup</td></tr><tr><td class="concise-ing">12 oz can Tomato Paste</td></tr><tr><td class="concise-ing">1/2 cup Brown Sugar, packed</td></tr><tr><td class="concise-ing">1/2 cup Butter or Margarine</td></tr><tr><td class="concise-ing">1/4 cup Lemon Juice</td></tr><tr><td class="concise-ing">1 Large Onion, sliced</td></tr><tr><td class="concise-ing">2 tbsp Worcestershire Sauce</td></tr><tr><td class="concise-ing">1 tbsp Salt</td></tr><tr><td class="concise-ing">1 tbsp Chili Powder</td></tr><tr><td class="concise-ing">1 tbsp Garlic Powder</td></tr><tr><td class="concise-ing">1 tbsp Crushed Red Pepper Flakes</td></tr><tr><td class="concise-ing">1/4 tsp Hot Pepper Sauce</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Store tightly covered in refrigerator</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-condiments-vinaigrette">
     <header class="card-header">
       <div class="card-top">
@@ -943,6 +969,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 cup Olive Oil</td><td class="concise-step" rowspan="6">combine in jar &amp;<br>shake vigorously</td></tr><tr><td class="concise-ing">2 tsp Dijon Mustard</td></tr><tr><td class="concise-ing">1 tsp Dillweed, dried</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Pepper</td></tr><tr><td class="concise-ing">1/2 cup Heinz Apple Cider Vinegar</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Makes 1 1/2 cups; refrigerate</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-confection-caramel-corn">
     <header class="card-header">
       <div class="card-top">
@@ -979,6 +1006,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 250°F</td></tr><tr><td class="concise-ing">2 sticks Butter, melted</td><td class="concise-step" rowspan="3">blend over heat,<br>stir constantly<br>to a boil</td><td class="concise-step" rowspan="3">boil on simmer<br>5 min<br>(do not stir)</td><td class="concise-step" rowspan="6">off heat,<br>stir in</td><td class="concise-step" rowspan="7">pour over<br>&amp; coat evenly</td><td class="concise-step" rowspan="7">bake uncovered<br>250°F<br>1 hr<br>(mix every 15 min)</td></tr><tr><td class="concise-ing">2 cups Dark Brown Sugar</td></tr><tr><td class="concise-ing">1/2 cup Dark Karo Syrup</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1/2 tsp Baking Soda</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">2 batches popped popcorn</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-almond-butter-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1015,6 +1043,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 1/2 cup Butter</td><td class="concise-step">cream thoroughly</td><td class="concise-step" rowspan="2">add gradually,<br>cream in well</td><td class="concise-step" rowspan="6">mix in</td><td class="concise-step" rowspan="6">bake 350°F<br>20 min</td></tr><tr><td class="concise-ing">1 cup Sugar</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-step" colspan="2">beat</td></tr><tr><td class="concise-ing">1 cup Almonds, chopped</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">3 cups Cake Flour</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-almond-crescents">
     <header class="card-header">
       <div class="card-top">
@@ -1052,6 +1081,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">1 # Margarine</td><td class="concise-step" rowspan="6">mix together</td><td class="concise-step" rowspan="6">roll small balls<br>into crescents</td><td class="concise-step" rowspan="6">bake 350°F<br>10–12 min<br>(golden brown<br>bottoms)</td></tr><tr><td class="concise-ing">1/2 # Conf. Sugar</td></tr><tr><td class="concise-ing">1/2 # Almonds, chopped</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">4 cups Flour</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Roll in conf. sugar; yield 4 doz.</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-anise-drops">
     <header class="card-header">
       <div class="card-top">
@@ -1086,6 +1116,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 Eggs</td><td class="concise-step" rowspan="2">beat w/ mixer<br>15 min until<br>satin smooth</td><td class="concise-step" rowspan="4">stir in anise oil;<br>fold flour w/ whisk<br>a little at a time</td><td class="concise-step" rowspan="4">drop 1/2 tsp/cookie<br>onto cookie sheet</td><td class="concise-step" rowspan="4">stand overnight<br>uncovered<br>(warm room)</td><td class="concise-step" rowspan="4">bake 350°F<br>until straw color</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">1/3 tsp Anise Oil</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 3/4 cup Flour</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Store separately due to strong aroma</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-butterettes">
     <header class="card-header">
       <div class="card-top">
@@ -1122,6 +1153,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">2 1/2 sticks Butter, softened</td><td class="concise-step" rowspan="5">mix together</td><td class="concise-step" rowspan="5">put through<br>cookie press</td><td class="concise-step" rowspan="5">bake 350°F<br>10–12 min<br>(golden brown<br>bottoms)</td></tr><tr><td class="concise-ing">2/3 cup Conf. Sugar</td></tr><tr><td class="concise-ing">1 Egg Yolk</td></tr><tr><td class="concise-ing">2 c Flour</td></tr><tr><td class="concise-ing">1/2 tsp Almond Extract</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Yield: 4 dozen</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-chinese-almond-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1159,6 +1191,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 375°F</td></tr><tr><td class="concise-ing">1 cup Butter</td><td class="concise-step" rowspan="3">cream butter,<br>beat in sugar<br>&amp; extract</td><td class="concise-step" rowspan="5">gradually mix in</td><td class="concise-step" rowspan="6">blend in</td><td class="concise-step" rowspan="7">shape 1 tsp balls,<br>roll in sugar</td><td class="concise-step" rowspan="8">place on sheet,<br>flatten w/ glass,<br>top w/ almond</td><td class="concise-step" rowspan="8">bake 375°F<br>10–12 min</td></tr><tr><td class="concise-ing">3/4 cup Sugar</td></tr><tr><td class="concise-ing">1 tsp Almond Extract</td></tr><tr><td class="concise-ing">2 cups sifted Flour</td><td class="concise-step" rowspan="2">sift together</td></tr><tr><td class="concise-ing">1/2 tsp Baking Powder</td></tr><tr><td class="concise-ing">1/2 cup Blanched Almonds, ground</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">Sugar (for rolling)</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">Whole Blanched Almonds (for topping)</td><td class="concise-spacer" colspan="4"></td></tr><tr class="concise-banner concise-finish"><td colspan="7">Remove to wire rack to cool; yield 4 dozen</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-choc-cherry-cookie">
     <header class="card-header">
       <div class="card-top">
@@ -1205,6 +1238,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">[1/2 cup Butter — omitted on card]</td><td class="concise-step" rowspan="2">beat butter till soft,<br>add sugar &amp; beat well</td><td class="concise-step" rowspan="4">beat in</td><td class="concise-step" rowspan="9">beat until<br>well mixed</td><td class="concise-step" rowspan="10">1&quot; balls 2&quot; apart,<br>press thumbprint,<br>place cherry in center</td><td class="concise-step" rowspan="12">spoon 1 tsp frosting<br>over each cherry<br>(spread to cover)</td><td class="concise-step" rowspan="12">bake 350°F<br>~10 min</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 1/2 tsp Vanilla</td></tr><tr><td class="concise-ing">1 1/2 cups all-purpose flour</td><td class="concise-step" rowspan="5" colspan="2">stir together</td></tr><tr><td class="concise-ing">1/2 cup Unsweetened Cocoa Powder</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Baking Powder</td></tr><tr><td class="concise-ing">1/4 tsp Baking Soda</td></tr><tr><td class="concise-ing">10 oz jar Maraschino Cherries</td><td class="concise-step" colspan="3">drain cherries &amp;<br>reserve juice</td></tr><tr><td class="concise-ing">1 cup Semisweet Chocolate pieces</td><td class="concise-step" rowspan="2">melt &amp; stir<br>over low heat</td><td class="concise-step" rowspan="2" colspan="3">stir in 4 tsp<br>reserved cherry juice<br>(more to thin if needed)</td></tr><tr><td class="concise-ing">1/2 cup Sweetened Condensed Milk</td></tr><tr class="concise-banner concise-finish"><td colspan="7">Remove &amp; cool; makes about 36 to 40 cookies</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Grandma&#x27;s card omits the butter measurement from the ingredient list (and skips adding the egg &amp; vanilla in the directions) — standard Chocolate Cherry Thumbprint recipes of this type use 1/2 cup butter.</p>
+        </aside></div>
   </article><article class="recipe-card" id="recipe-cookies-chocolate-melt-aways">
     <header class="card-header">
       <div class="card-top">
@@ -1243,6 +1281,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 250°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">1 cup Butter, softened</td><td class="concise-step" rowspan="2">cream, gradually<br>add sugar</td><td class="concise-step" rowspan="3">add</td><td class="concise-step" rowspan="6">mix in</td><td class="concise-step" rowspan="8">fold in</td><td class="concise-step" rowspan="8">shape 1 tsp balls<br>(allow room<br>for spreading)</td><td class="concise-step" rowspan="8">bake 250°F<br>40 min</td></tr><tr><td class="concise-ing">1 1/4 cup Conf. Sugar</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 cup sifted flour, ( add 2 tbsp flour if necessary)</td><td class="concise-step" rowspan="3" colspan="2">sift</td></tr><tr><td class="concise-ing">2 tbsp Cornstarch</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1 cup Nuts, chopped</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">9 3/4 oz Milk Choc. Bar, melted</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-date-nut-pinwheels">
     <header class="card-header">
       <div class="card-top">
@@ -1282,6 +1321,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/4 cup Shortening</td><td class="concise-step" rowspan="5">mix</td><td class="concise-step" rowspan="8">mix in dry</td><td class="concise-step" rowspan="8">form roll, wrap,<br>chill firm; halve &amp;<br>roll 11×7&quot; in wax paper</td><td class="concise-step" rowspan="12">spread filling,<br>roll 11&quot; side, seal,<br>wrap &amp; chill hrs</td><td class="concise-step" rowspan="12">preheat 400°F;<br>slice 1/4&quot; onto<br>lightly greased sheet</td><td class="concise-step" rowspan="12">bake 400°F<br>10 min</td></tr><tr><td class="concise-ing">1/4 cup Butter or Margarine</td></tr><tr><td class="concise-ing">1 cup Brown Sugar</td></tr><tr><td class="concise-ing">1 Egg</td></tr><tr><td class="concise-ing">1/2 tsp Vanilla</td></tr><tr><td class="concise-ing">1 3/4 cup all purpose Flour</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1/2 tsp Baking Soda</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">3/4# pitted chopped Dates or Prunes</td><td class="concise-step" rowspan="3">cook, stir constantly<br>until slightly thick;<br>cool</td><td class="concise-step" rowspan="4" colspan="2">add nuts</td></tr><tr><td class="concise-ing">1/3 cup Sugar</td></tr><tr><td class="concise-ing">1/3 cup Water</td></tr><tr><td class="concise-ing">1/2 cup Nuts</td><td class="concise-spacer"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-little-horns">
     <header class="card-header">
       <div class="card-top">
@@ -1319,6 +1359,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 1/2 cups Flour</td><td class="concise-step" rowspan="2">cut in as for<br>pie crust</td><td class="concise-step" rowspan="3">sprinkle over top</td><td class="concise-step" rowspan="5">add</td><td class="concise-step" rowspan="5">chill overnight;<br>small balls, press<br>to silver dollar</td><td class="concise-step" rowspan="7">coat w/ mixture<br>&amp; roll into horns</td><td class="concise-step" rowspan="7">bake 350°F<br>25–30 min<br>(greased sheet)</td></tr><tr><td class="concise-ing">1/2 # Butter</td></tr><tr><td class="concise-ing">1 pkg Dry Yeast</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">3 Egg Yolks</td><td class="concise-step" colspan="2">beat well</td></tr><tr><td class="concise-ing">1/2 pint Sour Cream</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Sugar</td><td class="concise-step" rowspan="2" colspan="4">mix</td></tr><tr><td class="concise-ing">1/2 cup ground Walnuts</td></tr><tr class="concise-banner concise-finish"><td colspan="7">Preheat oven to 350°F before shaping &amp; baking</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-magic-cookie-bars">
     <header class="card-header">
       <div class="card-top">
@@ -1355,6 +1396,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F (325°F for glass dish); use 13×9&quot; baking pan</td></tr><tr><td class="concise-ing">1/2 cup Margarine or Butter</td><td class="concise-step">melt in pan<br>in oven</td><td class="concise-step" rowspan="2">sprinkle over<br>margarine</td><td class="concise-step" rowspan="3">pour evenly<br>over crumbs</td><td class="concise-step" rowspan="6">top &amp; press<br>down firmly</td><td class="concise-step" rowspan="6">bake 350°F<br>(325°F glass)<br>25–30 min</td></tr><tr><td class="concise-ing">1 1/2 cups Graham Cracker Crumbs</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">14 oz Sweet Condensed Milk</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1 cup Semi-Sweet Chocolate Chips</td><td class="concise-spacer" rowspan="3" colspan="3"></td></tr><tr><td class="concise-ing">1 1/2 cups flaked Coconut</td></tr><tr><td class="concise-ing">1 cup chopped Nuts</td></tr><tr class="concise-banner concise-finish"><td colspan="6">7-Layer variation: add 6 oz butterscotch chips after chocolate chips</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-mexican-wedding-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1391,6 +1433,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 325°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">1 cup Butter, softened</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="6">add &amp; mix</td><td class="concise-step" rowspan="6">walnut-size balls<br>1&quot; apart; flatten w/<br>dampened glass bottom</td><td class="concise-step" rowspan="6">bake 325°F<br>~15 min</td></tr><tr><td class="concise-ing">1/2 cup Conf. sugar</td></tr><tr><td class="concise-ing">2 cups flour</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">1 cup pecans, ground</td></tr><tr><td class="concise-ing">2 tsp. Vanilla</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Coat with conf. sugar</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-peanut-butter-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1430,6 +1473,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 375°F</td></tr><tr><td class="concise-ing">1 cup Crisco</td><td class="concise-step">cream</td><td class="concise-step" rowspan="3">add &amp; cream</td><td class="concise-step" rowspan="6">beat in</td><td class="concise-step" rowspan="9">mix in</td><td class="concise-step" rowspan="9">1&quot; balls 2&quot; apart;<br>criss-cross w/ fork</td><td class="concise-step" rowspan="9">bake 375°F<br>~12 min</td></tr><tr><td class="concise-ing">1 cup Brown Sugar</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 cup Granulated Sugar</td></tr><tr><td class="concise-ing">2 Eggs, beaten</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">2 cups Peanut Butter</td></tr><tr><td class="concise-ing">2 1/2 cups Flour</td><td class="concise-spacer" rowspan="3" colspan="3"></td></tr><tr><td class="concise-ing">2 tsp Baking Soda</td></tr><tr><td class="concise-ing">1/4 cup Boiling Water</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-pecan-puffs">
     <header class="card-header">
       <div class="card-top">
@@ -1467,6 +1511,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">1/4# Margarine</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="6">add &amp; mix</td><td class="concise-step" rowspan="6">form into<br>small balls</td><td class="concise-step" rowspan="6">bake 350°F<br>13–15 min<br>(golden brown<br>bottoms)</td></tr><tr><td class="concise-ing">2 tbsp Sugar</td></tr><tr><td class="concise-ing">1 cup Flour</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">Pinch Salt</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">3/4 cup Ground Pecans</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Cool &amp; roll in conf. sugar; yield 2 doz cookies</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-potato-chip-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1505,6 +1550,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F; grease cookie sheet</td></tr><tr><td class="concise-ing">1 cup Butter or Margarine</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="4">add</td><td class="concise-step" rowspan="7">blend in</td><td class="concise-step" rowspan="8">stir in</td><td class="concise-step" rowspan="8">drop by tsp<br>onto sheet</td><td class="concise-step" rowspan="8">bake 350°F<br>12–15 min</td></tr><tr><td class="concise-ing">1 cup Brown Sugar</td></tr><tr><td class="concise-ing">2 Eggs</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Soda</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">2 cups Crushed Potato Chips</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-pressed-cookies">
     <header class="card-header">
       <div class="card-top">
@@ -1541,6 +1587,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 400°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">1# Butter or Margarine</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="4">add</td><td class="concise-step" rowspan="6">mix in w/ spoon,<br>then mix well<br>with hands</td><td class="concise-step" rowspan="6">press onto sheet;<br>decorate w/ colored<br>sugars or candies</td><td class="concise-step" rowspan="6">bake 400°F<br>6–8 min</td></tr><tr><td class="concise-ing">1 1/3 cup Sugar</td></tr><tr><td class="concise-ing">2 Eggs, slightly beaten</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">2 tsp Vanilla</td></tr><tr><td class="concise-ing">5 cups Flour</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-sugar-crescents">
     <header class="card-header">
       <div class="card-top">
@@ -1577,6 +1624,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/2 # Cream Cheese</td><td class="concise-step" rowspan="5">mix together</td><td class="concise-step" rowspan="5">chill overnight</td><td class="concise-step" rowspan="5">1 tsp balls,<br>roll into crescents<br>on ungreased sheet</td><td class="concise-step" rowspan="5">bake 400°F<br>10–12 min</td><td class="concise-step" rowspan="6">roll while warm</td></tr><tr><td class="concise-ing">1/2 # Margarine</td></tr><tr><td class="concise-ing">2 1/2 cup Flour</td></tr><tr><td class="concise-ing">1 cup ground walnuts</td></tr><tr><td class="concise-ing">Pinch Salt</td></tr><tr><td class="concise-ing">Granulated Sugar</td><td class="concise-spacer" colspan="4"></td></tr><tr class="concise-banner concise-finish"><td colspan="6">Preheat oven to 400°F before shaping &amp; baking</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-cookies-walnut-balls">
     <header class="card-header">
       <div class="card-top">
@@ -1614,6 +1662,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 375°F</td></tr><tr><td class="concise-ing">1 cup Butter</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="6">add &amp; mix well</td><td class="concise-step" rowspan="6">shape into<br>1/2&quot; balls</td><td class="concise-step" rowspan="6">bake 375°F<br>15 min</td></tr><tr><td class="concise-ing">1/4 cup Conf. Sugar</td></tr><tr><td class="concise-ing">1 1/2 tsp Water</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">2 tsp Vanilla</td></tr><tr><td class="concise-ing">2 cups Flour</td></tr><tr><td class="concise-ing">1 cup Walnuts, finely chopped</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Roll in powdered sugar while warm &amp; again after cool; yield approx. 5 doz.</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-apple-crisp">
     <header class="card-header">
       <div class="card-top">
@@ -1653,6 +1702,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">6 cups sliced peeled Apples</td><td class="concise-step" rowspan="4">mix</td><td class="concise-step" rowspan="5">stir in</td><td class="concise-step" rowspan="5">spoon into<br>1 1/2 qt<br>shallow dish</td><td class="concise-step" rowspan="9">sprinkle over<br>apple mixture</td><td class="concise-step" rowspan="9">bake 350°F:<br>30 min covered,<br>10–15 min uncov.<br>until tender</td></tr><tr><td class="concise-ing">1/4 cup Sugar or Honey</td></tr><tr><td class="concise-ing">1 tsp Cinnamon</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine, melted</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">3 tbsp Butter or Margarine</td><td class="concise-step" rowspan="3">cream &amp; blend</td><td class="concise-step" rowspan="4" colspan="2">stir in</td></tr><tr><td class="concise-ing">1/3 cup Sugar</td></tr><tr><td class="concise-ing">1 tbsp Flour</td></tr><tr><td class="concise-ing">1 1/2 cups Post Raisin Bran</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="6">Serve warm with whipped topping, if desired</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-apple-dumplings">
     <header class="card-header">
       <div class="card-top">
@@ -1697,6 +1747,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="2">mix</td><td class="concise-step" rowspan="3">cut in</td><td class="concise-step" rowspan="4">add, shape ball,<br>roll 12x18&quot; &amp;<br>cut 6 squares</td><td class="concise-step" rowspan="9">wrap apple,<br>2 tbsp mix &amp; butter;<br>pinch &amp; place<br>in 8x12&quot; pan</td><td class="concise-step" rowspan="13">cover dumplings<br>w/ syrup</td><td class="concise-step" rowspan="13">bake 350°F<br>1 hour</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">2/3 cup Crisco</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">5 tbsp Water</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup sugar</td><td class="concise-step" rowspan="3" colspan="3">mix</td></tr><tr><td class="concise-ing">1/4 cup flour</td></tr><tr><td class="concise-ing">1/4 tsp Cinnamon</td></tr><tr><td class="concise-ing">6 Granny Smith Apples</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">Butter (small piece per apple)</td></tr><tr><td class="concise-ing">1 Cup Sugar</td><td class="concise-step" rowspan="4" colspan="4">boil until<br>sugar dissolves</td></tr><tr><td class="concise-ing">2 cups Water</td></tr><tr><td class="concise-ing">4 tbsp Butter</td></tr><tr><td class="concise-ing">1 tsp Cinnamon</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-bananas">
     <header class="card-header">
       <div class="card-top">
@@ -1732,6 +1783,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 lg or 4 sml firm but ripe Bananas</td><td class="concise-step">peel &amp; slice<br>1/2&quot; diagonal</td><td class="concise-step" rowspan="3">cook single layer<br>med-low<br>3–4 min<br>until browned</td><td class="concise-step" rowspan="3">turn &amp; cook<br>until soft &amp;<br>richly browned</td><td class="concise-step" rowspan="5">top &amp; serve warm</td></tr><tr><td class="concise-ing">2 1/2 tbsp Butter</td><td class="concise-step" rowspan="2">cook med. heat<br>in lg skillet<br>until dissolved</td></tr><tr><td class="concise-ing">2 1/2 tbsp Brown Sugar</td></tr><tr><td class="concise-ing">1/2 cup Vanilla Yogurt</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">1/4 tsp grated Nutmeg</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-blueberry-buckle">
     <header class="card-header">
       <div class="card-top">
@@ -1772,6 +1824,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Grease 9&quot; baking pan; preheat oven to 350°F</td></tr><tr><td class="concise-ing">1/2 cup soft Butter or margarine</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="3">beat in</td><td class="concise-step" rowspan="8">alternate dry<br>&amp; zest w/ milk</td><td class="concise-step" rowspan="9">stir in</td><td class="concise-step" rowspan="14">spread in 9&quot; pan;<br>sprinkle w/ berries<br>&amp; crumb topping</td><td class="concise-step" rowspan="14">bake 350°F<br>45–50 min</td></tr><tr><td class="concise-ing">1/2 cup Sugar</td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 1/4 cups Flour</td><td class="concise-step" rowspan="4" colspan="2">dry + zest</td></tr><tr><td class="concise-ing">1 1/2 tsp Baking Powder</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1 tsp grated Lemon Zest</td></tr><tr><td class="concise-ing">1/3 cup Milk</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 tsp Vanilla</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">1 1/2 cups Blueberries, fresh</td><td class="concise-spacer" colspan="4"></td></tr><tr><td class="concise-ing">1/2 cup Sugar (crumb topping)</td><td class="concise-step" rowspan="4" colspan="4">mix until<br>crumbly</td></tr><tr><td class="concise-ing">1/3 cup Flour (crumb topping)</td></tr><tr><td class="concise-ing">1/2 tsp Cinnamon (crumb topping)</td></tr><tr><td class="concise-ing">1/4 cup Butter, softened (crumb topping)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-cherry-angel-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -1807,6 +1860,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">8 cup Angel Food Cake (small)</td><td class="concise-step">cube</td><td class="concise-step" rowspan="2">layer in<br>9x9x2&quot; pan:<br>1/2 cubed cake,<br>cherry filling,<br>rest of cake</td><td class="concise-step" rowspan="5">pour over<br>cake</td><td class="concise-step" rowspan="5">chill 5+ hrs<br>or overnight</td></tr><tr><td class="concise-ing">1 can Cherry Pie Filling</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 box Vanilla Instant Pudding</td><td class="concise-step" rowspan="3" colspan="2">combine &amp; beat<br>until smooth</td></tr><tr><td class="concise-ing">1 1/2 cup Milk</td></tr><tr><td class="concise-ing">1 cup Sour Cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-cherry-squares">
     <header class="card-header">
       <div class="card-top">
@@ -1845,6 +1899,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Grease 9x13&quot; pan; preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 sticks Margarine or Butter</td><td class="concise-step" rowspan="2">cream</td><td class="concise-step" rowspan="3">add</td><td class="concise-step" rowspan="6">add &amp; mix</td><td class="concise-step" rowspan="8">layer in 9x13&quot; pan:<br>3/4 batter,<br>cherry filling,<br>walnuts,<br>rest of batter (cobbler-style)</td><td class="concise-step" rowspan="8">bake 350°F<br>45 min</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">2 Eggs, beat in small bowl</td><td class="concise-step">beat in<br>small bowl</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="2" colspan="2">dry ingredients</td></tr><tr><td class="concise-ing">1/2 tsp Baking Powder</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1 (21 oz can) Cherry Pie Filling</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">1/2 cup Walnuts, chopped</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-chocolate-4-layer-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -1898,6 +1953,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 Cup Flour</td><td class="concise-step" rowspan="3">Layer 1 (Crust):<br>bake 9x13&quot; pan<br>350°F 10 min; cool</td><td class="concise-step" rowspan="6">Layer 2:<br>spread over<br>cooled crust</td><td class="concise-step" rowspan="8">Layer 3:<br>spread &amp; refrig.<br>overnight</td><td class="concise-step" rowspan="10">Layer 4:<br>spread Cool Whip<br>&amp; sprinkle Walnuts</td></tr><tr><td class="concise-ing">1/2 cup Ground Walnuts</td></tr><tr><td class="concise-ing">1 stick Butter or Margarine</td></tr><tr><td class="concise-ing">8 oz Cr Cheese, softened</td><td class="concise-step" rowspan="3">mix</td></tr><tr><td class="concise-ing">1 cup Conf. Sugar</td></tr><tr><td class="concise-ing">6 oz Cool Whip</td></tr><tr><td class="concise-ing">2 1/2 cups Milk</td><td class="concise-step" rowspan="2" colspan="2">mix until set</td></tr><tr><td class="concise-ing">2 sml pkgs Chocolate Instant Pudding</td></tr><tr><td class="concise-ing">6 oz Cool Whip</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">Walnuts</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-chocolate-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -1937,6 +1993,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 cup Flour</td><td class="concise-step" rowspan="3">mix like<br>pie dough</td><td class="concise-step" rowspan="3">pat into<br>9x12&quot; pyrex dish</td><td class="concise-step" rowspan="3">bake 350°F 15 min<br>until golden;<br>cool well</td><td class="concise-step" rowspan="6">spread over<br>cooled crust</td><td class="concise-step" rowspan="8">spread over<br>cheese layer<br>&amp; refrigerate</td><td class="concise-step" rowspan="9">top 1 hr<br>before serving</td></tr><tr><td class="concise-ing">3/4 Stick Margarine, softened</td></tr><tr><td class="concise-ing">1/2 cup Nuts, ground</td></tr><tr><td class="concise-ing">8 oz Cream Cheese</td><td class="concise-step" rowspan="3" colspan="3">blend w/ beater</td></tr><tr><td class="concise-ing">1 cup Confectioner&#x27;s Sugar</td></tr><tr><td class="concise-ing">1 cup Cool Whip</td></tr><tr><td class="concise-ing">2 sml. pkgs Instant Pudding</td><td class="concise-step" rowspan="2" colspan="4">beat &amp; let set<br>10 min</td></tr><tr><td class="concise-ing">3 cups Milk</td></tr><tr><td class="concise-ing">TOPPING: Cool Whip &amp; ground Nuts</td><td class="concise-spacer" colspan="5"></td></tr><tr class="concise-banner concise-finish"><td colspan="7">Filling options: Lemon or Banana Cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-crepes">
     <header class="card-header">
       <div class="card-top">
@@ -1977,6 +2034,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 cup All-Purpose Flour</td><td class="concise-step" rowspan="3">beat med. speed<br>until smooth</td><td class="concise-step" rowspan="4">add &amp; beat well</td><td class="concise-step" rowspan="5">stir in</td><td class="concise-step" rowspan="5">refrigerate<br>batter 1 hr</td><td class="concise-step" rowspan="6">pour 2 tbsp,<br>tilt to spread<br>&amp; cook 1 min</td><td class="concise-step" rowspan="6">flip &amp; cook<br>30 sec more</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1 1/4 cups Milk</td></tr><tr><td class="concise-ing">2 Eggs</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine, melted</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">Vegetable Oil</td><td class="concise-step" colspan="4">brush 6&quot; crepe pan<br>&amp; heat until hot</td></tr><tr class="concise-banner concise-finish"><td colspan="7">Cool on towel; fill with preserves, cottage cheese, cherries, etc.</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Filling: Use Preserves, cottage cheese, etc. Cherries, etc</p>
+        </aside></div>
   </article><article class="recipe-card" id="recipe-desserts-custard">
     <header class="card-header">
       <div class="card-top">
@@ -2013,6 +2075,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">4 Egg Yolks</td><td class="concise-step" rowspan="2">beat until<br>ribbons form</td><td class="concise-step" rowspan="3">combine</td><td class="concise-step" rowspan="3">cook until<br>thick</td><td class="concise-step" rowspan="4">stir in</td><td class="concise-step" rowspan="5">stir in</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">1 cup Milk</td><td class="concise-step">heat until hot</td></tr><tr><td class="concise-ing">2 tbsp Butter (chilled)</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">1 1/2 tsp Vanilla</td><td class="concise-spacer" colspan="4"></td></tr><tr class="concise-banner concise-finish"><td colspan="6">Top with fresh fruit — raspberries, peaches, blueberries, or strawberries</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-fried-apples">
     <header class="card-header">
       <div class="card-top">
@@ -2050,6 +2113,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3/4 cup Flour</td><td class="concise-step" rowspan="5">combine in<br>small bowl</td><td class="concise-step" rowspan="6">dip slices &amp; tap<br>off excess</td><td class="concise-step" rowspan="7">brown both sides<br>(do not crowd)</td></tr><tr><td class="concise-ing">1 1/2 rounded tsp Baking Powder</td></tr><tr><td class="concise-ing">5/8 cup cold Water</td></tr><tr><td class="concise-ing">1/8 cup Milk</td></tr><tr><td class="concise-ing">Pinch Sugar</td></tr><tr><td class="concise-ing">3 Granny Smith or Jonathan Apples</td><td class="concise-step">core &amp; slice<br>1/8&quot; crosswise<br>(leave skins on)</td></tr><tr><td class="concise-ing">1/2 cup Vegetable Oil</td><td class="concise-step" colspan="2">heat in 12&quot; skillet<br>until very hot</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Drain on paper towel; serve immediately</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-jello-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -2088,6 +2152,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 Egg Yolks</td><td class="concise-step" rowspan="2">beat</td><td class="concise-step" rowspan="3">mix</td><td class="concise-step" rowspan="5">add</td><td class="concise-step" rowspan="6">blend in</td><td class="concise-step" rowspan="8">layer in 9x13&quot;:<br>crackers, 1/2 mix,<br>crackers, 1/2 mix,<br>crackers, jello</td><td class="concise-step" rowspan="8">refrigerate<br>until jello is<br>completely set</td></tr><tr><td class="concise-ing">1/2 cup Sugar</td></tr><tr><td class="concise-ing">1/4 cup Melted Butter</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">20 oz Crushed Pineapple, drained</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Walnuts, chopped</td></tr><tr><td class="concise-ing">3 Egg Whites</td><td class="concise-step" colspan="3">beat until stiff</td></tr><tr><td class="concise-ing">Graham Crackers</td><td class="concise-spacer" colspan="4"></td></tr><tr><td class="concise-ing">2 sml or 1 lg box Jello, Cherry or Strawberry</td><td class="concise-step" colspan="4">prepare &amp; let<br>partially set</td></tr><tr class="concise-banner concise-finish"><td colspan="7">Top with whipping cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-jello-jigglers">
     <header class="card-header">
       <div class="card-top">
@@ -2120,6 +2185,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Lightly oil or spray inside of mold w/ non-stick cooking spray</td></tr><tr><td class="concise-ing">1 1/4 cups Boiling Water</td><td class="concise-step" rowspan="2">stir in med. bowl<br>3+ min<br>until dissolved</td><td class="concise-step" rowspan="2">pour into mold<br>(within 1/8&quot; of top)</td><td class="concise-step" rowspan="2">refrigerate<br>3+ hrs until firm</td></tr><tr><td class="concise-ing">1 pkg ( 8 serving size) or 2 pkg ( 4 serving size) any flavor</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Dip mold bottom in warm water ~15 sec; pull edges loose &amp; gently lift from mold</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-lemon-squares">
     <header class="card-header">
       <div class="card-top">
@@ -2165,6 +2231,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="3">mix &amp; press into<br>10x15&quot; cookie sheet</td><td class="concise-step" rowspan="3">bake 350°F<br>15–20 min;<br>cool completely</td><td class="concise-step" rowspan="5">spread over<br>cooled crust</td><td class="concise-step" rowspan="7">spread cooled<br>pie filling on top</td><td class="concise-step" rowspan="8">top w/ Cool Whip</td></tr><tr><td class="concise-ing">2 sticks Margarine, softened</td></tr><tr><td class="concise-ing">2 tbsp Sugar</td></tr><tr><td class="concise-ing">12 oz Cream Cheese</td><td class="concise-step" rowspan="2" colspan="2">beat until smooth</td></tr><tr><td class="concise-ing">1 1/2 cups Conf. Sugar</td></tr><tr><td class="concise-ing">2 boxes Lemon Pie Filling</td><td class="concise-step" rowspan="2" colspan="3">cook as directed;<br>cool</td></tr><tr><td class="concise-ing">4 tbsp Sugar</td></tr><tr><td class="concise-ing">8 oz Cool Whip</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-lemon-squares-2">
     <header class="card-header">
       <div class="card-top">
@@ -2209,6 +2276,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 stick Margarine</td><td class="concise-step" rowspan="3">mix like<br>pie crust</td><td class="concise-step" rowspan="3">pat into<br>8x12&quot; dish<br>(1/4&quot; sides)</td><td class="concise-step" rowspan="3">bake 350°F<br>15–20 min</td><td class="concise-step" rowspan="8">add &amp; bake<br>350°F<br>15 min more</td></tr><tr><td class="concise-ing">1 cup Flour</td></tr><tr><td class="concise-ing">1/4 cup Conf. Sugar</td></tr><tr><td class="concise-ing">1 cup Sugar</td><td class="concise-step" rowspan="5" colspan="3">mix w/ fork</td></tr><tr><td class="concise-ing">3 tbsp Flour</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">2 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1 tsp Lemon zest</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Sprinkle with conf. sugar; cut while warm &amp; cool in pan</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-miniature-cheesecakes">
     <header class="card-header">
       <div class="card-top">
@@ -2252,6 +2320,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven</td></tr><tr><td class="concise-ing">24 cupcake liners ( 2 1/2&quot;)</td><td class="concise-step" rowspan="2">line cupcake pans;<br>wafer in each bottom</td><td class="concise-step" rowspan="7">fill liners<br>3/4 full</td><td class="concise-step" rowspan="7">bake 15–20 min<br>until set</td><td class="concise-step" rowspan="9">top w/ spoonful<br>filling &amp; 1 tsp nuts</td><td class="concise-step" rowspan="9">chill</td></tr><tr><td class="concise-ing">24 Vanilla Wafers</td></tr><tr><td class="concise-ing">16 oz. Cream Cheese, softened</td><td class="concise-step" rowspan="5">beat in small bowl<br>until light &amp; fluffy</td></tr><tr><td class="concise-ing">3/4 cup Sugar</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">1 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">20 oz can Cherry or Blueberry Filling</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">1/2 cup sliced Nuts, optional</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Option: Use 48 (1 3/4&quot;) liners for Bon Bons</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Option: Use 48 (1 3/4&quot;) liners for Bon Bons.</p>
+        </aside></div>
   </article><article class="recipe-card" id="recipe-desserts-no-bake-cheesecake">
     <header class="card-header">
       <div class="card-top">
@@ -2286,6 +2359,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">8 OZ Cream Cheese, softened</td><td class="concise-step" rowspan="2">mix med. speed<br>until well blended</td><td class="concise-step" rowspan="3">gently stir in</td><td class="concise-step" rowspan="4">spoon into crust</td><td class="concise-step" rowspan="4">refrigerate 3 hrs<br>or overnight</td></tr><tr><td class="concise-ing">1/3 cup Sugar</td></tr><tr><td class="concise-ing">8 oz Cool Whip, thawed</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 - 9&quot; Pie Crust , ready to use</td><td class="concise-spacer" colspan="2"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Top with fresh fruit or cherry pie filling</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-peach-cobbler">
     <header class="card-header">
       <div class="card-top">
@@ -2330,6 +2404,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">3 cups Peaches</td><td class="concise-step">arrange in<br>pie dish</td><td class="concise-step" rowspan="4">sprinkle over<br>peaches</td><td class="concise-step" rowspan="11">drop dough by<br>tbsp onto peaches</td><td class="concise-step" rowspan="11">bake 350°F<br>25–30 min</td></tr><tr><td class="concise-ing">2/3 cup Sugar</td><td class="concise-step" rowspan="3">mix</td></tr><tr><td class="concise-ing">2 tbsp Flour</td></tr><tr><td class="concise-ing">1/4 tsp Cinnamon</td></tr><tr><td class="concise-ing">1 cup Flour</td><td class="concise-step" rowspan="4">combine dry</td><td class="concise-step" rowspan="7">add</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1 1/2 tsp Baking Powder</td></tr><tr><td class="concise-ing">2 tbsp Sugar</td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">3 tbsp Milk</td></tr><tr><td class="concise-ing">1/3 cup Crisco</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-pumpkin-cake-roll">
     <header class="card-header">
       <div class="card-top">
@@ -2374,6 +2449,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F; grease &amp; flour 10x15&quot; jellyroll pan lined w/ waxed paper; dust towel w/ conf. sugar</td></tr><tr><td class="concise-ing">1 cup Granulated Sugar</td><td class="concise-step" rowspan="7">combine</td><td class="concise-step" rowspan="7">bake 350°F<br>15 min</td><td class="concise-step" rowspan="7">turn onto towel,<br>roll 5–10 min;<br>unroll &amp; cool</td><td class="concise-step" rowspan="11">spread filling<br>on open cake</td><td class="concise-step" rowspan="11">set on towel,<br>roll up &amp;<br>refrigerate</td></tr><tr><td class="concise-ing">3 Eggs</td></tr><tr><td class="concise-ing">2/3 cup canned Pumpkin</td></tr><tr><td class="concise-ing">3/4 cup all-purpose Flour</td></tr><tr><td class="concise-ing">1 tsp Baking Soda</td></tr><tr><td class="concise-ing">1 tsp Iodized Salt</td></tr><tr><td class="concise-ing">1/2 tsp Cinnamon</td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine</td><td class="concise-step" rowspan="4" colspan="3">beat until smooth</td></tr><tr><td class="concise-ing">8 oz Cream Cheese</td></tr><tr><td class="concise-ing">1 cup Powdered Sugar</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-rainbow-7-layer-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -2413,6 +2489,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1st 3 oz pkg Jello (red)</td><td class="concise-step" rowspan="3">dissolve in hot,<br>add cold water</td><td class="concise-step" rowspan="3" colspan="2">pour in 9x13&quot;<br>glass dish &amp; chill<br>~30 min until firm</td><td class="concise-step" rowspan="9">pour 1/3 cream<br>over 1 1/2 c firm Jello;<br>chill until firm<br>(keep rest @ RT)</td><td class="concise-step" rowspan="12">repeat alternating<br>remaining Jellos &amp;<br>1/3 cream layers<br>(chill each firm)</td></tr><tr><td class="concise-ing">1 cup Hot Water</td></tr><tr><td class="concise-ing">1/2 cup Cold Water</td></tr><tr><td class="concise-ing">2 cups Milk</td><td class="concise-step" rowspan="2">boil, dissolve sugar;<br>remove from heat</td><td class="concise-step" rowspan="4">mix well</td><td class="concise-step" rowspan="6">beat until smooth</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">2 envelopes unflavored Gelatin</td><td class="concise-step" rowspan="2">soften</td></tr><tr><td class="concise-ing">1/2 cup Cold Water</td></tr><tr><td class="concise-ing">1 pt Sour Cream</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">2 tsp Vanilla</td></tr><tr><td class="concise-ing">2nd–4th 3 oz pkgs Jello (green, yellow &amp; orange)</td><td class="concise-step" rowspan="3" colspan="4">dissolve 1 pkg<br>at a time in 1 c hot<br>+ 1/2 c cold water</td></tr><tr><td class="concise-ing">3 cups Hot Water (1 cup per pkg)</td></tr><tr><td class="concise-ing">1 1/2 cups Cold Water (1/2 cup per pkg)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-rhubarb-crisp">
     <header class="card-header">
       <div class="card-top">
@@ -2450,6 +2527,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">6 cups Rhubarb, diced</td><td class="concise-step" rowspan="2" colspan="2">place in 9x9&quot; pan<br>&amp; sprinkle w/ sugar</td><td class="concise-step" rowspan="7">sprinkle over<br>sweetened rhubarb</td><td class="concise-step" rowspan="7">bake 350°F<br>35 min until<br>golden brown</td></tr><tr><td class="concise-ing">1/4 cup Sugar, granulated</td></tr><tr><td class="concise-ing">3/4 cup Brown Sugar, packed</td><td class="concise-step" rowspan="4">combine &amp; mix well<br>in small bowl</td><td class="concise-step" rowspan="5">cut in w/<br>pastry blender<br>until coarse crumbs</td></tr><tr><td class="concise-ing">1/2 cup all-purpose Flour</td></tr><tr><td class="concise-ing">1/2 cup Quick Oats, uncooked</td></tr><tr><td class="concise-ing">1 tsp Cinnamon or apple pie spice</td></tr><tr><td class="concise-ing">5 tbsp Margarine, room temp.</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Serve with vanilla ice cream, milk, or vanilla yogurt</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-rum-kissed-pineapple">
     <header class="card-header">
       <div class="card-top">
@@ -2484,6 +2562,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 Pineapple, peeled &amp; cored &amp; cut into 1&quot; chunks</td><td class="concise-step" rowspan="4">combine in bowl</td><td class="concise-step" rowspan="4">macerate 1+ hr<br>(or cover &amp; refrig.<br>overnight)</td></tr><tr><td class="concise-ing">2 tbsp Dark Rum</td></tr><tr><td class="concise-ing">1 Lime, juice &amp; zest</td></tr><tr><td class="concise-ing">2 tbsp Brown Sugar, or to taste</td></tr><tr class="concise-banner concise-finish"><td colspan="3">If chilled, bring to room temp ~1 hr before serving; good with plain cake or ice cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-desserts-strawberry-angel-dessert">
     <header class="card-header">
       <div class="card-top">
@@ -2519,6 +2598,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 sml Angel Cake, broken into pieces</td><td class="concise-step" colspan="2">place pieces<br>in 9x13&quot; pan</td><td class="concise-step" rowspan="4">pour jello<br>mixture over cake</td><td class="concise-step" rowspan="5">cover w/ Dream<br>or Cool Whip</td></tr><tr><td class="concise-ing">1 lg Strawberry Jello</td><td class="concise-step" rowspan="3">combine</td><td class="concise-step" rowspan="3">let gel slightly<br>until set</td></tr><tr><td class="concise-ing">2 cups boiling water</td></tr><tr><td class="concise-ing">2 - 10 oz pkgs frozen Strawberries</td></tr><tr><td class="concise-ing">1 lg pkg Dream Whip or Cool Whip</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-frosting-cream-cheese-frosting">
     <header class="card-header">
       <div class="card-top">
@@ -2554,6 +2634,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">8 oz Cream Cheese, softened</td><td class="concise-step" rowspan="2">beat until smooth</td><td class="concise-step" rowspan="3">beat on low<br>(gradually add)</td><td class="concise-step" rowspan="4">add &amp; beat</td><td class="concise-step" rowspan="5">thin as needed</td></tr><tr><td class="concise-ing">1/2 stick Butter or Margarine, softened</td></tr><tr><td class="concise-ing">4 cups Conf. Sugar</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 tsp Vanilla</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">Milk, as needed</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Frosts one cake</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-frosting-creamy-frosting">
     <header class="card-header">
       <div class="card-top">
@@ -2590,6 +2671,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/2 cup Margarine</td><td class="concise-step" rowspan="4">cream</td><td class="concise-step" rowspan="6">add pudding &amp;<br>beat 8–10 min<br>until creamy</td></tr><tr><td class="concise-ing">1/2 cup Crisco</td></tr><tr><td class="concise-ing">1 cup Powdered Sugar</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">3 oz pkg Vanilla Instant Pudding</td><td class="concise-step" rowspan="2">mix &amp; set aside</td></tr><tr><td class="concise-ing">1 cup Milk</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Yield: frosting for one 9&quot; cake</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-frosting-mock-whip-cream-icing">
     <header class="card-header">
       <div class="card-top">
@@ -2627,6 +2709,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/2 cup Sugar</td><td class="concise-step" rowspan="2">combine</td><td class="concise-step" rowspan="4">add</td><td class="concise-step" rowspan="4">cook low heat<br>stirring constantly<br>(thick custard)</td><td class="concise-step" rowspan="4">remove from heat<br>&amp; cool<br>(stir occasionally)</td><td class="concise-step" rowspan="7">add cold custard &amp;<br>beat 10+ min<br>until creamy</td></tr><tr><td class="concise-ing">2 tbsp Flour</td></tr><tr><td class="concise-ing">1 cup Milk</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 Egg</td></tr><tr><td class="concise-ing">1 cup Shortening</td><td class="concise-step" rowspan="3" colspan="4">cream</td></tr><tr><td class="concise-ing">4 tbsp Confectioners&#x27; Sugar</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Frosts 1 large cake</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-frosting-orange-cr-ch-frosting">
     <header class="card-header">
       <div class="card-top">
@@ -2662,6 +2745,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 oz Cream Cheese, softened</td><td class="concise-step" rowspan="4">beat in small bowl<br>until light &amp; fluffy</td><td class="concise-step" rowspan="5">gradually add &amp;<br>mix until fluffy<br>(spreading consistency)</td></tr><tr><td class="concise-ing">1 tbsp Butter, softened</td></tr><tr><td class="concise-ing">1 tsp Orange Juice</td></tr><tr><td class="concise-ing">1 tsp Grated Orange Peel</td></tr><tr><td class="concise-ing">1 1/2 cups Conf. Sugar, sifted</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="3">Add a little more conf. sugar if too thin; makes enough for a 13×9&quot; cake</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-frosting-soft-white-icing">
     <header class="card-header">
       <div class="card-top">
@@ -2700,6 +2784,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 Egg White</td><td class="concise-step">beat until stiff</td><td class="concise-step" rowspan="2">beat in 1 tbsp<br>at a time until<br>stiff; set aside</td><td class="concise-step" rowspan="8">beat until<br>smooth &amp; creamy</td></tr><tr><td class="concise-ing">1 cup Confectioners&#x27; Sugar</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1/2 cup Crisco</td><td class="concise-step" rowspan="6" colspan="2">cream until<br>very light</td></tr><tr><td class="concise-ing">1 tbsp Margarine</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1 cup Confectioners&#x27; Sugar</td></tr><tr><td class="concise-ing">2 tbsp Milk</td></tr><tr><td class="concise-ing">2 tsp Vanilla</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Excellent on any cake, especially Devil&#x27;s Food! (Note: card text mentions flour, omitted from ingredients)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-meats-crockpot-beef">
     <header class="card-header">
       <div class="card-top">
@@ -2741,6 +2826,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 1/2 to 2 # lean Beef Chuck, cubed</td><td class="concise-step" rowspan="6">place in<br>crockpot</td><td class="concise-step" rowspan="7">add flour &amp;<br>coat thoroughly</td><td class="concise-step" rowspan="12">cook on low<br>8 hrs<br>(or high 4 hrs)</td></tr><tr><td class="concise-ing">2 Medium Onions, quartered</td></tr><tr><td class="concise-ing">4 Celery Stalks, bite size pcs</td></tr><tr><td class="concise-ing">4 Carrots, bite size pcs</td></tr><tr><td class="concise-ing">1 Green Pepper, bite size pcs</td></tr><tr><td class="concise-ing">1 # Mushrooms or 1 jar, drained</td></tr><tr><td class="concise-ing">1/2 cup Flour</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">16oz can Whole Tomatoes &amp; juice OR 1 can diced Tomatoes &amp; juice</td><td class="concise-spacer" rowspan="5" colspan="2"></td></tr><tr><td class="concise-ing">3 tbsp Molasses</td></tr><tr><td class="concise-ing">3 tbsp Soy Sauce</td></tr><tr><td class="concise-ing">2 tbsp Gravy Master</td></tr><tr><td class="concise-ing">Pepper to taste</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Serve over steamed rice or lightly seasoned egg noodles</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-meats-lamb-shanks">
     <header class="card-header">
       <div class="card-top">
@@ -2781,6 +2867,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Use heavy dutch oven (or bake covered at 325°F)</td></tr><tr><td class="concise-ing">4 Lamb Shanks (3 1/2 to 4#)</td><td class="concise-step" rowspan="2">rub shanks</td><td class="concise-step" rowspan="3">coat well</td><td class="concise-step" rowspan="5">sear in hot oil,<br>brown onions,<br>pour off fat</td><td class="concise-step" rowspan="9">cover &amp; simmer<br>(or bake 325°F)<br>1 1/2 hrs</td><td class="concise-step" rowspan="11">simmer until<br>veg tender<br>30 min</td></tr><tr><td class="concise-ing">2 Cloves Garlic, thinly sliced</td></tr><tr><td class="concise-ing">3 tbsp Flour</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 tbsp Vegetable Oil</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">2 tbsp Onions, diced</td></tr><tr><td class="concise-ing">1 1/2 cup Tomato Juice</td><td class="concise-spacer" rowspan="4" colspan="3"></td></tr><tr><td class="concise-ing">1/2 Cup Lemon Juice</td></tr><tr><td class="concise-ing">1/3 tsp Pepper</td></tr><tr><td class="concise-ing">1/2 Bay Leaf</td></tr><tr><td class="concise-ing">3 cup Diced Vegetables: Onions, Carrots, Celery, Turnips &amp; Tomatoes, Grn Peppers</td><td class="concise-spacer" rowspan="2" colspan="4"></td></tr><tr><td class="concise-ing">1/2 cup Water</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-meats-leg-of-lamb">
     <header class="card-header">
       <div class="card-top">
@@ -2817,6 +2904,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 Leg of Lamb, (4 #)</td><td class="concise-step" rowspan="2">slit fat &amp;<br>insert under fat</td><td class="concise-step" rowspan="4">rub exterior</td><td class="concise-step" rowspan="6">place on rack;<br>sprinkle w/</td><td class="concise-step" rowspan="6">roast lightly<br>covered 350°F<br>1 hr</td><td class="concise-step" rowspan="6">uncover &amp;<br>roast 350°F<br>1 hr longer</td></tr><tr><td class="concise-ing">1 Clove Garlic, cut in 4 slices</td></tr><tr><td class="concise-ing">1 tsp Salt</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1/2 tsp Pepper</td></tr><tr><td class="concise-ing">2 tsp Basil Leaves, dried</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">6 lemons</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Serve with mint jelly</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-meats-ribs">
     <header class="card-header">
       <div class="card-top">
@@ -2853,6 +2941,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Prepare grill &amp; heavy double-thickness foil packet</td></tr><tr><td class="concise-ing">6 to 8# Spare Ribs</td><td class="concise-step" rowspan="2" colspan="2">steam sealed<br>on grill<br>1 hr</td><td class="concise-step" rowspan="7">grill &amp; baste<br>30 min total<br>(15 min / side)</td></tr><tr><td class="concise-ing">2 tbsp Water</td></tr><tr><td class="concise-ing">8 1/2 oz Can Crushed Pineapple</td><td class="concise-step" rowspan="2">combine</td><td class="concise-step" rowspan="5">add &amp; heat<br>5 min</td></tr><tr><td class="concise-ing">2 tsp Cornstarch</td></tr><tr><td class="concise-ing">3 tbsp Honey</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">2 tbsp Soy Sauce</td></tr><tr><td class="concise-ing">2 tbsp Cider Vinegar</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Do not open packet while steaming; watch sauce carefully so it does not burn</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-meats-veal-breast-stuffed">
     <header class="card-header">
       <div class="card-top">
@@ -2892,6 +2981,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">4 Rib Veal Breast</td><td class="concise-step" colspan="3">trim &amp; slice<br>big pocket<br>along rib bones</td><td class="concise-step" rowspan="11">stuff to 1&quot; thick<br>&amp; skewer w/<br>2 wooden skewers</td><td class="concise-step" rowspan="11">roast 350°F<br>2–2 1/2 hrs</td></tr><tr><td class="concise-ing">1/2# Chicken Livers</td><td class="concise-step" rowspan="2">saute, chop<br>finely, set aside</td><td class="concise-step" rowspan="8">combine</td><td class="concise-step" rowspan="10">stir in milk,<br>then eggs</td></tr><tr><td class="concise-ing">2 tbsp Butter (half)</td></tr><tr><td class="concise-ing">1/2 cup Onion, chopped</td><td class="concise-step" rowspan="3">saute until<br>soft</td></tr><tr><td class="concise-ing">1/2 cup Celery, chopped</td></tr><tr><td class="concise-ing">2 tbsp Butter (remaining)</td></tr><tr><td class="concise-ing">1 cup Seasoned Bread Stuffing</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1/2 cup Parsley, chopped</td></tr><tr><td class="concise-ing">Salt &amp; Pepper, to taste</td></tr><tr><td class="concise-ing">1/2 cup Milk</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">2 Eggs, lightly beaten</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-farfalle-salad">
     <header class="card-header">
       <div class="card-top">
@@ -2932,6 +3022,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">12 oz Farfalle</td><td class="concise-step">cook per pkg;<br>drain &amp; cool</td><td class="concise-step" rowspan="8">toss; cover<br>&amp; refrigerate</td><td class="concise-step" rowspan="10">garnish &amp; serve</td></tr><tr><td class="concise-ing">3 tbsp Red Wine Vinegar</td><td class="concise-step" rowspan="7">blend until<br>smooth</td></tr><tr><td class="concise-ing">1/2 cup Fresh Basil Leaves, loosely packed</td></tr><tr><td class="concise-ing">2 cloves Garlic, minced</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 cup Sugar</td></tr><tr><td class="concise-ing">1/3 cup Parmesan Cheese, grated</td></tr><tr><td class="concise-ing">1/2 cup Olive Oil</td></tr><tr><td class="concise-ing">Black Pepper, to taste</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">Cherry Tomatoes for garnish</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-fettucine-and-seafood">
     <header class="card-header">
       <div class="card-top">
@@ -2969,6 +3060,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 tbsp Butter or Margarine</td><td class="concise-step" rowspan="2">melt &amp;<br>stir in</td><td class="concise-step" rowspan="3">add gradually;<br>stir until thick</td><td class="concise-step" rowspan="4">cook &amp; stir<br>until smooth</td><td class="concise-step" rowspan="5">fold in &amp;<br>heat 3 min<br>(stir occasionally)</td><td class="concise-step" rowspan="7">toss w/ pasta<br>&amp; sprinkle</td></tr><tr><td class="concise-ing">4 tsp Flour</td></tr><tr><td class="concise-ing">1 1/2 cup Half-and Half</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1/4 cup Parmesan Cheese, grated</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1 pkg Louis Kemp Crab Delights</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">6 oz Fettucini, cooked</td><td class="concise-spacer" rowspan="2" colspan="4"></td></tr><tr><td class="concise-ing">1 tbsp Parsley, fresh &amp; chopped</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Serve immediately</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-lasagna">
     <header class="card-header">
       <div class="card-top">
@@ -3005,6 +3097,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 1/4 cup Spaghetti Sauce, (28 oz)</td><td class="concise-step" rowspan="2">mix; set aside</td><td class="concise-step" rowspan="6">layer in 12×8&quot; dish:<br>1c sauce on bottom;<br>2× (1/2 noodles, 1/2 cottage,<br>1/3 mozz, 1/2 rest sauce);<br>top w/ remaining mozz</td><td class="concise-step" rowspan="6">bake 350°F<br>45 min</td></tr><tr><td class="concise-ing">1# Ground Beef, cooked &amp; drained</td></tr><tr><td class="concise-ing">2 cups Cottage Cheese</td><td class="concise-step" rowspan="2">mix until<br>blended</td></tr><tr><td class="concise-ing">1 Egg, beaten</td></tr><tr><td class="concise-ing">6 Lasagna Noodles, cooked, drained &amp; rinsed</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">2 cups Kraft Mozzarella Cheese, Shredded Low-Moisture Part-Skim (divided)</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Let stand 10 min before serving</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-macaroni-and-cheese">
     <header class="card-header">
       <div class="card-top">
@@ -3044,6 +3137,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 375°F</td></tr><tr class="concise-banner concise-prep"><td colspan="6">Butter 1 1/2 qt. casserole dish</td></tr><tr><td class="concise-ing">1 1/2 cups Milk, scalded</td><td class="concise-step" rowspan="3">cook med. heat;<br>stir until melted</td><td class="concise-step" rowspan="5">stir in</td><td class="concise-step" rowspan="6">alternate layers<br>in casserole</td><td class="concise-step" rowspan="9">sprinkle on top</td><td class="concise-step" rowspan="9">bake uncovered<br>375°F<br>20–25 min<br>(until crumbs browned)</td></tr><tr><td class="concise-ing">2 tsps Onion, grated</td></tr><tr><td class="concise-ing">1/4 lb Cheddar Cheese, grated (half)</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1/4 tsp black or white Pepper</td></tr><tr><td class="concise-ing">2 cups Elbow Macaroni, uncooked</td><td class="concise-step" colspan="2">cook 5–10 min;<br>drain &amp; rinse</td></tr><tr><td class="concise-ing">1/4 lb Cheddar Cheese, grated (remaining)</td><td class="concise-spacer" rowspan="3" colspan="3"></td></tr><tr><td class="concise-ing">1/2 cup bread crumbs, tossed in 3 tbsp melted butter</td></tr><tr><td class="concise-ing">1 tbsp Paprika</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Scalding milk tip: heat slowly in small pan until tiny bubbles appear around edge, before milk boils up</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-mexicali-pasta">
     <header class="card-header">
       <div class="card-top">
@@ -3079,6 +3173,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">8 oz Sea-Shell Macaroni (about 3 1/2 c), cooked &amp; drained</td><td class="concise-step" rowspan="4">combine in<br>large bowl</td></tr><tr><td class="concise-ing">1 1/4 cups prepared Salsa</td></tr><tr><td class="concise-ing">16 oz can Black Beans, rinse &amp; drain</td></tr><tr><td class="concise-ing">1 pkg (10 oz) frozen corn, thawed</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Serve at room temp (or to serve hot: heat salsa, beans &amp; corn in large skillet, then toss w/ hot sea-shells)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pasta-picnic-macaroni-and-cheese">
     <header class="card-header">
       <div class="card-top">
@@ -3120,6 +3215,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1# Farfalle, cooked &amp; drained</td><td class="concise-step" rowspan="5">combine in<br>large bowl</td><td class="concise-step" rowspan="12">toss well<br>&amp; season</td><td class="concise-step" rowspan="12">cover &amp; chill<br>overnight<br>(toss occasionally)</td></tr><tr><td class="concise-ing">2 cups X Sharp Cheddar Cheese, Cubed</td></tr><tr><td class="concise-ing">6 or 7 Green Onions, chopped, discard most of green tops</td></tr><tr><td class="concise-ing">1 to 1 1/2 cups tomatoes, diced</td></tr><tr><td class="concise-ing">2-3 tbsp fresh Basil, shredded</td></tr><tr><td class="concise-ing">4 tbsp Dijon Mustard</td><td class="concise-step" rowspan="6">whisk in<br>separate bowl</td></tr><tr><td class="concise-ing">4 tbsp fresh Lemon juice</td></tr><tr><td class="concise-ing">4 tbsp Balsamic Vinegar</td></tr><tr><td class="concise-ing">2/3 cup Extra Virgin Olive Oil</td></tr><tr><td class="concise-ing">1/4 to 1/2 tsp Garlic, granulated</td></tr><tr><td class="concise-ing">1/2 to 1 tsp Onion Powder</td></tr><tr><td class="concise-ing">Salt &amp; Pepper, to taste</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="4">Serve chilled</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-apple-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3155,6 +3251,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 400°F; have unbaked double pie crust ready</td></tr><tr><td class="concise-ing">6 Cups sliced apples (Use Jonathan or Granny)</td><td class="concise-step" rowspan="4">toss together</td><td class="concise-step" rowspan="5">place in bottom crust<br>&amp; dot w/</td><td class="concise-step" rowspan="5">cover w/ top crust;<br>bake 400°F<br>15 min</td><td class="concise-step" rowspan="5">reduce to 350°F;<br>bake 30 min</td></tr><tr><td class="concise-ing">1 Cup Sugar</td></tr><tr><td class="concise-ing">3 tbsp. Tapioca</td></tr><tr><td class="concise-ing">3/4 tsp. Cinnamon</td></tr><tr><td class="concise-ing">Butter</td><td class="concise-spacer"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-banana-cream-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3195,6 +3292,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 medium Bananas (for bottom)</td><td class="concise-step" rowspan="2">slice, dip<br>&amp; drain</td><td class="concise-step" rowspan="3" colspan="2">arrange on<br>bottom of crust</td><td class="concise-step" rowspan="9">pour over; cover<br>&amp; chill 4 hrs<br>(until set)</td><td class="concise-step" rowspan="12">spread cream<br>&amp; garnish top</td></tr><tr><td class="concise-ing">ReaLemon Juice Concentrate (for dipping)</td></tr><tr><td class="concise-ing">9&quot; baked Pie Crust</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">3 tbsp Cornstarch</td><td class="concise-step" rowspan="2">dissolve</td><td class="concise-step" rowspan="4">stir in; cook &amp; stir<br>until thick &amp; bubbly</td><td class="concise-step" rowspan="6">off heat, add;<br>cool slightly</td></tr><tr><td class="concise-ing">1 2/3 cups Water</td></tr><tr><td class="concise-ing">14 oz Sweetened Condensed Milk</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">3 Egg Yolks, beaten</td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">Whipped Cream</td><td class="concise-spacer" colspan="4"></td></tr><tr><td class="concise-ing">1 medium Banana (remaining, for garnish)</td><td class="concise-step" rowspan="2" colspan="4">slice, dip<br>&amp; drain</td></tr><tr><td class="concise-ing">ReaLemon Juice Concentrate (for garnish)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-butter-and-crisco-pie-crust-2">
     <header class="card-header">
       <div class="card-top">
@@ -3230,6 +3328,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 1/2 cups Flour</td><td class="concise-step" rowspan="5">mix w/<br>pastry blender</td><td class="concise-step" rowspan="5">roll out &amp;<br>chill 30 min</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/2 cup unsalted, cold Butter</td></tr><tr><td class="concise-ing">1/2 cup Crisco</td></tr><tr><td class="concise-ing">6 - 7 tbsp Cold Water</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Add filling &amp; bake per pie recipe</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-cheese-bon-bons">
     <header class="card-header">
       <div class="card-top">
@@ -3267,6 +3366,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="3">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">Crushed Vanilla Wafers</td><td class="concise-step">place 1 tsp<br>in bon bon cups</td><td class="concise-step" rowspan="6">fill cups almost full;<br>bake 350°F<br>20 min</td></tr><tr><td class="concise-ing">2 - 8 oz pkgs Cream Cheese</td><td class="concise-step" rowspan="5">beat w/ mixer<br>until smooth</td></tr><tr><td class="concise-ing">3/4 cup Sugar</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">1 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Optional: place cherry pie filling on each bon bon</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-cherry-cheese-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3303,6 +3403,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">8 oz Cream Cheese, softened</td><td class="concise-step">beat until<br>fluffy</td><td class="concise-step" rowspan="2">gradually beat<br>until smooth</td><td class="concise-step" rowspan="4">stir in</td><td class="concise-step" rowspan="5">pour into crust;<br>chill 3 hrs<br>(until set)</td><td class="concise-step" rowspan="6">top w/<br>before serving</td></tr><tr><td class="concise-ing">14 oz Sweet Condensed Milk</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1/3 cup ReaLemon Lemon Juice</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Vanilla</td></tr><tr><td class="concise-ing">1 (9&quot;) Graham Cracker Crust or baked pastry shell</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">21 oz can Cherry Pie Filling, chilled</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-chocolate-velvet-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3340,6 +3441,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 400°F</td></tr><tr><td class="concise-ing">1 - 9&quot; unbaked Pie Crust</td><td class="concise-step" colspan="2">bake 400°F<br>15 min</td><td class="concise-step" rowspan="6">pour in hot crust;<br>bake 400°F<br>10 min</td><td class="concise-step" rowspan="6">reduce to 300°F;<br>bake 20 min<br>(until center set);<br>cool</td><td class="concise-step" rowspan="7">top w/</td></tr><tr><td class="concise-ing">2 - 1 oz squares unsweetened Choc.</td><td class="concise-step" rowspan="2">melt over<br>low heat</td><td class="concise-step" rowspan="5">off heat: stir in eggs,<br>add water &amp; vanilla;<br>mix well</td></tr><tr><td class="concise-ing">1 - 14 oz Sweet Condensed Milk</td></tr><tr><td class="concise-ing">2 Eggs, well beaten</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1 cup Water</td></tr><tr><td class="concise-ing">2 tsp Vanilla</td></tr><tr><td class="concise-ing">Whipped Cream</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-crisco-pie-crust-2">
     <header class="card-header">
       <div class="card-top">
@@ -3374,6 +3476,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="4">blend w/ pastry cutter<br>until ball forms</td><td class="concise-step" rowspan="4">divide into<br>2 pieces</td></tr><tr><td class="concise-ing">3/4 cups Crisco</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">5 - 6 tbsp Water</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-lard-pie-crust-2">
     <header class="card-header">
       <div class="card-top">
@@ -3411,6 +3514,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 1/2 cups Flour</td><td class="concise-step" rowspan="3">sift &amp; blend<br>(coarse meal)</td><td class="concise-step" rowspan="6">add to form<br>soft dough</td><td class="concise-step" rowspan="7">dust w/ flour, roll 16×7&quot;;<br>dot upper 2/3, fold lower 1/3<br>to center &amp; top over;<br>chill covered 30 min</td><td class="concise-step" rowspan="7">2× book-fold turns:<br>dust w/ flour, seam down<br>(open side facing you),<br>roll 16×7&quot;, fold edges to<br>center &amp; halve<br>(chill covered 15 min, then 30 min)</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/2 cup cold Lard, cut into bits</td></tr><tr><td class="concise-ing">1 Egg Yolk, lightly beaten</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1/3 cup Ice Water</td></tr><tr><td class="concise-ing">1 stick unsalted Butter, cut into bits</td><td class="concise-spacer" colspan="2"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-lemon-pineapple-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3446,6 +3550,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 can Thank You Lemon Filling</td><td class="concise-step" rowspan="2">mix</td><td class="concise-step" rowspan="4">fold in &amp;<br>add vanilla</td><td class="concise-step" rowspan="5">pour into</td><td class="concise-step" rowspan="5">chill overnight<br>in refrigerator</td></tr><tr><td class="concise-ing">20 oz Crushed Pineapple, undrained</td></tr><tr><td class="concise-ing">1 box Dream Whip (2 envelope pkg)</td><td class="concise-step">beat per<br>pkg directions</td></tr><tr><td class="concise-ing">1 tsp Vanilla</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 9&quot; Pie Crust, baked</td><td class="concise-spacer" colspan="2"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Top with Cool Whip</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-never-fail-meringue">
     <header class="card-header">
       <div class="card-top">
@@ -3481,6 +3586,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 450°F; have cooled pie filling in shell ready</td></tr><tr><td class="concise-ing">3 Egg Whites</td><td class="concise-step">beat until<br>frothy</td><td class="concise-step" rowspan="5">slowly pour in<br>while beating;<br>beat 5 min</td><td class="concise-step" rowspan="5">spread over cooled<br>pie filling &amp;<br>seal to crust</td><td class="concise-step" rowspan="5">bake 450°F<br>5–7 min<br>(until golden)</td></tr><tr><td class="concise-ing">1 tbsp Cornstarch</td><td class="concise-step" rowspan="4">mix &amp; cook<br>thick &amp; clear;<br>cool slightly</td></tr><tr><td class="concise-ing">6 tbsp White Sugar</td></tr><tr><td class="concise-ing">1/2 cup Water</td></tr><tr><td class="concise-ing">Few grains Salt</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-pecan-tarts">
     <header class="card-header">
       <div class="card-top">
@@ -3520,6 +3626,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 325°F; use ungreased muffin cups</td></tr><tr><td class="concise-ing">2 (3 oz) pkgs Cream Cheese</td><td class="concise-step" rowspan="3">mix until<br>thoroughly blended</td><td class="concise-step" rowspan="3">press in muffin cups<br>(no air bubbles)</td><td class="concise-step" rowspan="8">drop 1 tsp / shell;<br>bake 325°F<br>~30 min</td></tr><tr><td class="concise-ing">3/4 cup Butter or Margarine</td></tr><tr><td class="concise-ing">1 1/2 cup All Purpose Flour, heaping</td></tr><tr><td class="concise-ing">2 Eggs, slightly beaten</td><td class="concise-step" rowspan="5" colspan="2">mix filling</td></tr><tr><td class="concise-ing">1/2 cup Light Brown Sugar, packed</td></tr><tr><td class="concise-ing">1/2 tsp Vanilla</td></tr><tr><td class="concise-ing">1/2# Pecans, chopped</td></tr><tr><td class="concise-ing">3 tbsp Butter, melted</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Remove from pans immediately (yields 48 small tarts); if filling is too thick, add 2 tbsp corn syrup or honey</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-pumpkin-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3558,6 +3665,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 425°F</td></tr><tr><td class="concise-ing">16 oz can Pumpkin</td><td class="concise-step" rowspan="7">mix well in<br>large bowl</td><td class="concise-step" rowspan="8">pour into</td><td class="concise-step" rowspan="8">bake 425°F<br>15 min</td><td class="concise-step" rowspan="8">reduce to 350°F;<br>bake 35–40 min<br>(knife clean 1&quot; from edge)</td></tr><tr><td class="concise-ing">14 oz can Condensed Sweet Milk</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">1 tsp Ground Cinnamon</td></tr><tr><td class="concise-ing">1/2 tsp Ground Ginger</td></tr><tr><td class="concise-ing">1/2 tsp Ground Nutmeg</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1 9&quot; unbaked Pastry Shell</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Cool; garnish as desired</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-pumpkin-pie-2">
     <header class="card-header">
       <div class="card-top">
@@ -3597,6 +3705,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 425°F</td></tr><tr><td class="concise-ing">4 Eggs, slightly beaten</td><td class="concise-step" rowspan="8">combine in<br>order given</td><td class="concise-step" rowspan="9">pour into</td><td class="concise-step" rowspan="9">bake 425°F<br>14 min</td><td class="concise-step" rowspan="9">reduce to 350°F;<br>bake 45 min<br>(knife clean)</td></tr><tr><td class="concise-ing">1 can Pumpkin solid pack (29 oz)</td></tr><tr><td class="concise-ing">1 1/2 cups Sugar</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">2 tsp Cinnamon, ground</td></tr><tr><td class="concise-ing">1 tsp Ginger, ground</td></tr><tr><td class="concise-ing">1/2 tsp Cloves, ground</td></tr><tr><td class="concise-ing">3 cups Evaporated Milk</td></tr><tr><td class="concise-ing">2 9&quot; unbaked Pie Crusts</td><td class="concise-spacer"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Cool; garnish with whipped topping (makes 2 9&quot; pies)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-raspberry-yogurt-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3633,6 +3742,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Drain thawed raspberries, reserving juice; add water to juice to measure 2/3 cup</td></tr><tr><td class="concise-ing">2/3 cup Sugar</td><td class="concise-step" rowspan="3">heat &amp; stir<br>until dissolved</td><td class="concise-step" rowspan="5">off heat, gradually<br>stir in &amp; mix well</td><td class="concise-step" rowspan="6">stir in</td><td class="concise-step" rowspan="7">pour into &amp;<br>chill ~4 hrs<br>(until set)</td></tr><tr><td class="concise-ing">2 Envelopes (2 tbsp) unflavored Gelatin</td></tr><tr><td class="concise-ing">2/3 cup Reserved Raspberry Juice + Water</td></tr><tr><td class="concise-ing">1 carton (8 oz) Vanilla Yogurt</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 cup Sour Cream</td></tr><tr><td class="concise-ing">1 carton (10 oz) frozen Red Raspberries, thawed</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1 Keebler Ready Crust Shortbread pie crust</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Garnish with whipped topping as desired</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-pies-strawberry-pie">
     <header class="card-header">
       <div class="card-top">
@@ -3671,6 +3781,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">9&quot; Pie Crust, baked &amp; cooled</td><td class="concise-step" rowspan="2" colspan="3">arrange in</td><td class="concise-step" rowspan="8">add remaining<br>mixture to crust</td><td class="concise-step" rowspan="9">top w/</td></tr><tr><td class="concise-ing">1/2 Qt. Strawberries, hull &amp; wash (half)</td></tr><tr><td class="concise-ing">1 1/2 cup Water</td><td class="concise-step" rowspan="4">combine &amp; cook<br>until clear</td><td class="concise-step" rowspan="5">stir in<br>&amp; cool</td><td class="concise-step" rowspan="6">stir into<br>cooled mixture</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">Pinch of Salt</td></tr><tr><td class="concise-ing">1/4 cup Cornstarch</td></tr><tr><td class="concise-ing">1 pkg. Strawberry Jello</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1/2 Qt. Strawberries, hull &amp; wash (remaining)</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 pt Whipped Cream</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-poultry-chicken-supreme">
     <header class="card-header">
       <div class="card-top">
@@ -3707,6 +3818,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">6 Chicken Breasts, boned &amp; skinned</td><td class="concise-step" rowspan="3">season chicken</td><td class="concise-step" rowspan="6">pour over chicken<br>in flat casserole</td><td class="concise-step" rowspan="6">bake 350°F<br>1 1/2 hrs</td></tr><tr><td class="concise-ing">Salt &amp; Pepper, Garlic Salt</td></tr><tr><td class="concise-ing">Hot Sauce to taste</td></tr><tr><td class="concise-ing">1 can Mushroom Soup</td><td class="concise-step" rowspan="3">mix</td></tr><tr><td class="concise-ing">1 Sml Can Mushrooms with juice</td></tr><tr><td class="concise-ing">1 cup Sour Cream</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Serve over noodles or rice</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-poultry-game-hens">
     <header class="card-header">
       <div class="card-top">
@@ -3744,6 +3856,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat broiler</td></tr><tr><td class="concise-ing">2 Cornish Hens, 1 1/2# each</td><td class="concise-step">cut in half,<br>discard backbones</td><td class="concise-step" rowspan="4">brush</td><td class="concise-step" rowspan="4">broil skin side down<br>~5&quot; from heat<br>10 min</td><td class="concise-step" rowspan="8">brush w/ glaze &amp;<br>turn skin side up</td><td class="concise-step" rowspan="8">broil 5 min more<br>until brown</td></tr><tr><td class="concise-ing">2 tsp Olive Oil (remaining)</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Black Pepper</td></tr><tr><td class="concise-ing">2 tsp Olive Oil (of 4 tsp)</td><td class="concise-step" rowspan="3">cook med heat<br>~1 min</td><td class="concise-step" rowspan="4" colspan="2">stir in</td></tr><tr><td class="concise-ing">2 tbsp Orange Marmalade</td></tr><tr><td class="concise-ing">1/4 tsp Curry Powder</td></tr><tr><td class="concise-ing">1 tsp Vinegar, cider or white</td><td class="concise-spacer"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-poultry-paprikash">
     <header class="card-header">
       <div class="card-top">
@@ -3782,6 +3895,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 lb Chicken Breasts, boneless</td><td class="concise-step" rowspan="3">saute in large skillet<br>until chicken browned</td><td class="concise-step" rowspan="4">sprinkle</td><td class="concise-step" rowspan="6">stir in &amp;<br>simmer 5 min</td><td class="concise-step" rowspan="7">stir in &amp; heat<br>(do not boil)</td><td class="concise-step" rowspan="8">serve over</td></tr><tr><td class="concise-ing">1 med Onion, halved &amp; sliced</td></tr><tr><td class="concise-ing">2 tsp Vegetable Oil</td></tr><tr><td class="concise-ing">2 tsp Paprika</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 can Cream of Chicken Soup</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1/4 cup Water</td></tr><tr><td class="concise-ing">1/4 cup lowfat Sour Cream or Yogurt</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">Hot Cooked Noodles</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-quiche-ham-and-cheese-quiche">
     <header class="card-header">
       <div class="card-top">
@@ -3822,6 +3936,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Grease deep 9&quot; pie dish</td></tr><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 400°F</td></tr><tr><td class="concise-ing">1 1/2 cups Ham, cubed</td><td class="concise-step" rowspan="6">layer in greased<br>deep 9&quot; pie dish</td><td class="concise-step" rowspan="10">pour over<br>filling</td><td class="concise-step" rowspan="10">bake 400°F<br>10 min</td><td class="concise-step" rowspan="10">reduce to 350°F,<br>bake 40–45 min</td></tr><tr><td class="concise-ing">1/2 # Bacon, cook, dice &amp; drain</td></tr><tr><td class="concise-ing">1 cup Cheddar cheese, shredded</td></tr><tr><td class="concise-ing">1 cup Colby-Jack cheese, shredded</td></tr><tr><td class="concise-ing">1 sml Onion</td></tr><tr><td class="concise-ing">4 oz Mushrooms, slice &amp; saute</td></tr><tr><td class="concise-ing">4 Eggs, beaten</td><td class="concise-step" rowspan="4">beat well<br>in med bowl</td></tr><tr><td class="concise-ing">2 cups Milk</td></tr><tr><td class="concise-ing">1/2 cup Biscuit baking mix</td></tr><tr><td class="concise-ing">Salt &amp; Pepper, to taste</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-quiche-quiche-lorraine">
     <header class="card-header">
       <div class="card-top">
@@ -3861,6 +3976,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 425°F</td></tr><tr><td class="concise-ing">1 Pie Crust for 9&quot; Pie</td><td class="concise-step">line 9&quot; pie dish</td><td class="concise-step" rowspan="4">sprinkle in<br>crust</td><td class="concise-step" rowspan="9">pour into crust</td><td class="concise-step" rowspan="9">bake 425°F<br>15 min</td><td class="concise-step" rowspan="9">reduce to 300°F,<br>bake 40 min until<br>knife 1&quot; from edge<br>comes out clean</td></tr><tr><td class="concise-ing">1/2# Bacon, fried &amp; crumbled</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">1 cup Swiss Cheese, shredded</td></tr><tr><td class="concise-ing">1/3 cup Onion, minced</td></tr><tr><td class="concise-ing">4 Eggs</td><td class="concise-step" rowspan="5" colspan="2">blend w/<br>electric beater</td></tr><tr><td class="concise-ing">2 cups Light Cream</td></tr><tr><td class="concise-ing">3/4 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Sugar</td></tr><tr><td class="concise-ing">1/8 tsp Cayenne Pepper</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Let pie stand 10–15 min before cutting</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-quiche-zucchini-and-sausage-quiche">
     <header class="card-header">
       <div class="card-top">
@@ -3902,6 +4018,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 450°F</td></tr><tr><td class="concise-ing">1 10&quot; unbaked Pie Shell</td><td class="concise-step">bake 450°F<br>8 min</td><td class="concise-step" rowspan="5">layer in shell:<br>zucchini, sausage,<br>then Swiss cheese</td><td class="concise-step" rowspan="11">pour into shell</td><td class="concise-step" rowspan="11">bake 450°F<br>15 min</td><td class="concise-step" rowspan="11">lower to 350°F,<br>bake 20–30 min<br>until center firm<br>yet soft</td></tr><tr><td class="concise-ing">2 cups Zucchini, shred &amp; unpeeled</td><td class="concise-step" rowspan="2">saute until<br>tender &amp; drain</td></tr><tr><td class="concise-ing">1 tbsp Butter or Margarine</td></tr><tr><td class="concise-ing">1/2 # Bulk Pork Sausage, browned &amp; well drained</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 cup Swiss Cheese, shredded</td></tr><tr><td class="concise-ing">4 Eggs, lightly beaten</td><td class="concise-step" rowspan="6" colspan="2">mix well</td></tr><tr><td class="concise-ing">1 cup Milk</td></tr><tr><td class="concise-ing">1/2 cup Half &amp; Half Cream</td></tr><tr><td class="concise-ing">1/4 cup grated Parmesan Cheese</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Pepper</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-quiche-zucchini-quiche">
     <header class="card-header">
       <div class="card-top">
@@ -3941,6 +4058,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Grease 10&quot; pie dish</td></tr><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">3 Zucchini, medium</td><td class="concise-step" rowspan="9">combine</td><td class="concise-step" rowspan="9">place in greased<br>10&quot; pie dish</td><td class="concise-step" rowspan="9">bake 350°F<br>40 min</td></tr><tr><td class="concise-ing">1/2 cup Onion, chopped</td></tr><tr><td class="concise-ing">1 cup Bisquick Mix</td></tr><tr><td class="concise-ing">4 Eggs, beaten</td></tr><tr><td class="concise-ing">1/2 cup Oil</td></tr><tr><td class="concise-ing">1/4 tsp Garlic Powder</td></tr><tr><td class="concise-ing">1/2 tsp Parsley</td></tr><tr><td class="concise-ing">1/4 tsp Oregano</td></tr><tr><td class="concise-ing">1/2 cup Parmesan Cheese</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-cranberry-salad">
     <header class="card-header">
       <div class="card-top">
@@ -3984,6 +4102,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 envelopes Unflavored Gelatine</td><td class="concise-step" rowspan="2">soften in<br>large bowl</td><td class="concise-step" rowspan="5">stir until<br>dissolved</td><td class="concise-step" rowspan="7">stir in</td><td class="concise-step" rowspan="7">chill 3/4 cup in<br>1 1/2 qt mold until firm;<br>chill rest until<br>beginning to set</td><td class="concise-step" rowspan="10">fold into rest<br>&amp; pour into mold</td></tr><tr><td class="concise-ing">3/4 cup Cold Water</td></tr><tr><td class="concise-ing">1 1/2 cups Cranberry Juice (of 4 cups)</td><td class="concise-step">heat</td></tr><tr><td class="concise-ing">1/3 cup Sugar</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1/3 cup Lemon Juice</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">2 1/2 cups Cranberry Juice (remaining)</td></tr><tr><td class="concise-ing">1 1/2 cups chopped unpeeled Apple</td><td class="concise-spacer" rowspan="3" colspan="4"></td></tr><tr><td class="concise-ing">3/4 cup chopped Celery</td></tr><tr><td class="concise-ing">1/2 cup broken Walnuts</td></tr><tr class="concise-banner concise-finish"><td colspan="6">Chill overnight; serve with dressing (equal parts mayo &amp; sour cream)</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Dressing: equal parts of mayo and sour cream.</p>
+        </aside></div>
   </article><article class="recipe-card" id="recipe-salads-german-potato-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4024,6 +4147,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">12 Potatoes</td><td class="concise-step">cook until almost<br>done (still firm)</td><td class="concise-step" rowspan="3">slice warm,<br>toss w/ chopped<br>onion &amp; salt;<br>keep warm</td><td class="concise-step" rowspan="8">add dressing<br>to potatoes</td><td class="concise-step" rowspan="10">sprinkle w/<br>chopped egg &amp; parsley</td></tr><tr><td class="concise-ing">1/2 medium Onion</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">Salt to taste</td></tr><tr><td class="concise-ing">4 slices Bacon</td><td class="concise-step">cut up &amp; fry<br>until crisp;<br>remove from heat</td><td class="concise-step" rowspan="5">add off heat,<br>return &amp; cook<br>until thickened</td></tr><tr><td class="concise-ing">1-1/2 cup Vinegar</td><td class="concise-step" rowspan="4">mix</td></tr><tr><td class="concise-ing">1/2 cup Sugar</td></tr><tr><td class="concise-ing">1/2 cup Water</td></tr><tr><td class="concise-ing">1 tsp Flour</td></tr><tr><td class="concise-ing">1 hard boiled Egg</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">Parsley, chopped</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Serve warm</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-italian-bruschetta">
     <header class="card-header">
       <div class="card-top">
@@ -4065,6 +4189,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 pint Grape Tomatoes, halved</td><td class="concise-step" rowspan="11">combine in<br>large bowl</td><td class="concise-step" rowspan="11">taste &amp; adjust<br>seasoning; let stand<br>10 min at room temp</td></tr><tr><td class="concise-ing">2 Celery Ribs, diced</td></tr><tr><td class="concise-ing">1/4 cup Black Pitted Olives, sliced</td></tr><tr><td class="concise-ing">1/3 cup Stuffed Green Olives, sliced</td></tr><tr><td class="concise-ing">1/4 cup minced Parsley</td></tr><tr><td class="concise-ing">1 sml clove Garlic, peeled &amp; minced</td></tr><tr><td class="concise-ing">1 lg Carrot, julienne</td></tr><tr><td class="concise-ing">1/3 sweet Onion, finely minced</td></tr><tr><td class="concise-ing">1 tbsp Virgin Olive Oil</td></tr><tr><td class="concise-ing">1/2 tbsp Balsamic Vinegar</td></tr><tr><td class="concise-ing">Salt &amp; freshly ground pepper to taste</td></tr><tr class="concise-banner concise-finish"><td colspan="3">Serve over 3/4&quot; thick grilled Italian or French bread slices</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-layered-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4104,6 +4229,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 Hd Lettuce, or any combination</td><td class="concise-step">shred into<br>large bowl</td><td class="concise-step" rowspan="4">layer over<br>lettuce</td><td class="concise-step" rowspan="5">spread over top</td><td class="concise-step" rowspan="9">sprinkle on top</td></tr><tr><td class="concise-ing">1/3 cup Green Onion, chopped</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">8 oz Green Peas, frozen</td></tr><tr><td class="concise-ing">8 oz Water Chestnuts, sliced</td></tr><tr><td class="concise-ing">1 1/2 cup Mayonnaise, Hellman&#x27;s</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Parmesan Cheese</td><td class="concise-step" rowspan="4" colspan="3">mix</td></tr><tr><td class="concise-ing">1/4 tsp Garlic Powder</td></tr><tr><td class="concise-ing">1 tsp Seasoned Salt</td></tr><tr><td class="concise-ing">Pepper to taste</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Before serving, arrange tomatoes, eggs, &amp; bacon bits on top</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-lemon-mold">
     <header class="card-header">
       <div class="card-top">
@@ -4139,6 +4265,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 lg Lemon Jello</td><td class="concise-step" rowspan="3">mix</td><td class="concise-step" rowspan="4">add &amp; chill<br>2 hrs</td><td class="concise-step" rowspan="4">whip</td><td class="concise-step" rowspan="5">add, whip &amp;<br>place in mold</td></tr><tr><td class="concise-ing">2 1/2 cups Boiling Water</td></tr><tr><td class="concise-ing">1/4 cup White Sugar</td></tr><tr><td class="concise-ing">6 oz Lemonade Concentrate (6 oz)</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">9 oz Cool Whip</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Refrigerate overnight</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-lime-jello-mold">
     <header class="card-header">
       <div class="card-top">
@@ -4173,6 +4300,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Lightly oil mold</td></tr><tr><td class="concise-ing">1 cup Boiling Water</td><td class="concise-step" rowspan="2">combine</td><td class="concise-step" rowspan="3">add</td><td class="concise-step" rowspan="5">add &amp; pour into<br>lightly oiled mold</td></tr><tr><td class="concise-ing">1 Lime Jello (lg pkg)</td></tr><tr><td class="concise-ing">lg pinch of Salt</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 #2 can Crushed Pineapple, undrained</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 pt Sour Cream</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Refrigerate overnight</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-marinated-vegetable-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4213,6 +4341,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 cup Broccoli Florets, blanched</td><td class="concise-step" rowspan="10">combine in large<br>bowl &amp; toss well</td></tr><tr><td class="concise-ing">1 cup Cauliflower Florets, blanched</td></tr><tr><td class="concise-ing">1 cup Celery, sliced</td></tr><tr><td class="concise-ing">1 cup Carrots, sliced</td></tr><tr><td class="concise-ing">1/2 cup Green Pepper, chopped</td></tr><tr><td class="concise-ing">1/2 cup Red Onion, thinly sliced</td></tr><tr><td class="concise-ing">4 oz Kidney Beans, cook &amp; drain</td></tr><tr><td class="concise-ing">4 oz Garbanzo Beans, cook &amp; drain</td></tr><tr><td class="concise-ing">10 sml Black Olives, sliced</td></tr><tr><td class="concise-ing">3/4 cup Italian Dressing, reduced-calorie</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Refrigerate at least 3 hours or overnight</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-pineapple-picnic-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4249,6 +4378,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">20 oz Crushed Pineapple, undrained</td><td class="concise-step" rowspan="2">gradually stir<br>pineapple into<br>cream cheese</td><td class="concise-step" rowspan="3">stir in until<br>thickening</td><td class="concise-step" rowspan="5">fold in</td><td class="concise-step" rowspan="5">pour into<br>9x13&quot; dish</td></tr><tr><td class="concise-ing">8 oz Cream Cheese, softened</td></tr><tr><td class="concise-ing">1 lg pkg Instant Vanilla Pudding Mix</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">12 oz Pineapple chunks, drained</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">8 oz Cool Whip, thawed</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Chill before serving</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Pie Filling alt.: Fold in 1–2 sliced sml bananas, spoon into two 8&quot; graham cracker crusts, smooth, garnish w/ berries &amp; chill overnight</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-pineapple-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4284,6 +4414,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 lg can crushed Pineapple</td><td class="concise-step">heat</td><td class="concise-step" rowspan="2">stir until<br>dissolved;<br>cool thoroughly</td><td class="concise-step" rowspan="5">fold in</td></tr><tr><td class="concise-ing">1 box Strawberry gelatin</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 cup Cottage Cheese (1#)</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1 cup Pecans</td></tr><tr><td class="concise-ing">1 lg Cool whip</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Chill until firm &amp; serve</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-seven-layer-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4324,6 +4455,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 head Lettuce, shredded (1/2 Bowl)</td><td class="concise-step" rowspan="5">layer in<br>large bowl</td><td class="concise-step" rowspan="6">spread over top</td><td class="concise-step" rowspan="8">sprinkle over</td><td class="concise-step" rowspan="9">add on top</td></tr><tr><td class="concise-ing">1/2 cup Green Pepper, chopped</td></tr><tr><td class="concise-ing">1/2 cup Celery, chopped</td></tr><tr><td class="concise-ing">1/2 cup Scallions, chopped</td></tr><tr><td class="concise-ing">1 box frozen peas, cook &amp; drain</td></tr><tr><td class="concise-ing">1 1/2 cups Hellman&#x27;s Salad Dressing</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 tbsp Sugar</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">8 slices Bacon, cook &amp; crumble</td></tr><tr><td class="concise-ing">1 cup Cheese, shredded (use Swiss or Cheddar)</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Cover with saran wrap &amp; refrigerate at least 24 hours; toss when ready to serve</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-sinful-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4360,6 +4492,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">6 oz pkg Strawberry Jello</td><td class="concise-step" rowspan="2">dissolve<br>completely; cool</td><td class="concise-step" rowspan="5">stir in &amp;<br>divide in half</td><td class="concise-step" rowspan="5">chill 1/2 in 8&quot;x12&quot;<br>pan until set (~1 hr);<br>keep rest at room temp</td><td class="concise-step" rowspan="6">spread evenly<br>over set Jello</td><td class="concise-step" rowspan="6">pour remaining<br>Jello on top</td></tr><tr><td class="concise-ing">2 cups Boiling Water</td></tr><tr><td class="concise-ing">3 med Bananas</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">20 oz Strawberries, thaw &amp; drain</td></tr><tr><td class="concise-ing">20 oz Crushed Pineapple, drained</td></tr><tr><td class="concise-ing">1 pt Sour Cream</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="6">Cover &amp; refrigerate until set (~1 1/2 hrs or overnight)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-taco-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4400,6 +4533,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 # Grd Chuck, brown &amp; crumble</td><td class="concise-step" rowspan="2">brown &amp; drain<br>excess fat<br>(opt.: + 1 bottle<br>Mild Salsa/Sauce)</td><td class="concise-step" rowspan="8">add remaining<br>ingredients</td><td class="concise-step" rowspan="9">toss</td></tr><tr><td class="concise-ing">1 med Onion, chopped</td></tr><tr><td class="concise-ing">1 Head Lettuce, shred as for coleslaw</td><td class="concise-spacer" rowspan="6"></td></tr><tr><td class="concise-ing">1 Green Pepper, chopped</td></tr><tr><td class="concise-ing">1 # Sharp Cheddar Cheese, shredded</td></tr><tr><td class="concise-ing">2 Tomatoes, cubed</td></tr><tr><td class="concise-ing">1 10 oz bag Taco Chips, crushed</td></tr><tr><td class="concise-ing">4 Scallions, chopped</td></tr><tr><td class="concise-ing">1 - 8oz Catalina Dressing</td><td class="concise-spacer" colspan="2"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-salads-waldorf-coleslaw">
     <header class="card-header">
       <div class="card-top">
@@ -4435,6 +4569,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">6 cups Cabbage, shredded</td><td class="concise-step" rowspan="5">blend</td></tr><tr><td class="concise-ing">2 cups Apples, chopped, Red &amp; Golden Delicious</td></tr><tr><td class="concise-ing">1/2 cup Raisins</td></tr><tr><td class="concise-ing">1/4 cup salted Peanuts</td></tr><tr><td class="concise-ing">Miracle Whip salad dressing</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Refrigerate</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-barbecued-shrimp">
     <header class="card-header">
       <div class="card-top">
@@ -4473,6 +4608,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 # Fresh Shrimp</td><td class="concise-step" colspan="2">split, devein<br>(leave tail/shell)<br>&amp; arrange in<br>shallow dish</td><td class="concise-step" rowspan="8">pour over &amp;<br>marinate 15 min<br>per side</td><td class="concise-step" rowspan="8">grill or broil<br>3–5 min,<br>basting<br>several times</td></tr><tr><td class="concise-ing">1 Clove Garlic</td><td class="concise-step" rowspan="2">mash in<br>small bowl</td><td class="concise-step" rowspan="7">stir into<br>marinade</td></tr><tr><td class="concise-ing">1/8 tsp Salt</td></tr><tr><td class="concise-ing">1/8 cup Soy Sauce</td><td class="concise-spacer" rowspan="5"></td></tr><tr><td class="concise-ing">1/8 cup Lemon Juice</td></tr><tr><td class="concise-ing">1 tbsp chopped Parsley</td></tr><tr><td class="concise-ing">3/4 tsp dehydrated Onion</td></tr><tr><td class="concise-ing">1/8 tsp Pepper</td></tr><tr class="concise-banner concise-finish"><td colspan="5">Use remaining marinade as extra sauce</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-broiled-catfish">
     <header class="card-header">
       <div class="card-top">
@@ -4511,6 +4647,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Well-grease broiler pan</td></tr><tr><td class="concise-ing">6 Catfish Fillets or Whole Fish</td><td class="concise-step">clean, wash<br>&amp; dry</td><td class="concise-step" rowspan="7">place on pan<br>&amp; brush w/<br>sauce</td><td class="concise-step" rowspan="7">broil 3&quot; from heat<br>4–6 min; turn,<br>brush w/ sauce,<br>broil 4–6 min<br>until fish flakes</td><td class="concise-step" rowspan="8">serve w/<br>lemon wedges</td></tr><tr><td class="concise-ing">1/3 cup Soy Sauce</td><td class="concise-step" rowspan="6">mix<br>thoroughly</td></tr><tr><td class="concise-ing">3 tbsp Oil</td></tr><tr><td class="concise-ing">1 clove Garlic, finely chopped</td></tr><tr><td class="concise-ing">1/2 tsp Ginger, optional</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp White Pepper</td></tr><tr><td class="concise-ing">1 Lemon</td><td class="concise-step" colspan="3">cut into<br>wedges</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-catfish">
     <header class="card-header">
       <div class="card-top">
@@ -4546,6 +4683,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">6 Catfish Fillets</td><td class="concise-step" rowspan="4">shake in brown<br>paper bag to coat</td><td class="concise-step" rowspan="5">cook on high<br>until catfish<br>floats to top &amp;<br>golden brown</td></tr><tr><td class="concise-ing">2 cups Self-Rising Cornmeal</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Pepper</td></tr><tr><td class="concise-ing">1 qt Oil ( or more )</td><td class="concise-step">heat until<br>&quot;SMOKING HOT&quot;</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-cod-fillets">
     <header class="card-header">
       <div class="card-top">
@@ -4585,6 +4723,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Grease shallow baking dish; preheat oven to 450°F</td></tr><tr><td class="concise-ing">3/4 cup Bread Crumbs</td><td class="concise-spacer"></td><td class="concise-step" rowspan="2">place in dish<br>over bread<br>crumbs</td><td class="concise-step" rowspan="9">pour over fish;<br>sprinkle w/<br>paprika</td><td class="concise-step" rowspan="9">bake 450°F<br>~10 min per inch,<br>basting<br>several times</td></tr><tr><td class="concise-ing">2 lbs Cod Fillets</td><td class="concise-step">wipe w/<br>damp cloth</td></tr><tr><td class="concise-ing">1/2 cup Melted butter</td><td class="concise-step" rowspan="7" colspan="2">mix<br>together</td></tr><tr><td class="concise-ing">1 tbsp Vinegar</td></tr><tr><td class="concise-ing">1 tbsp Worcestershire Sauce</td></tr><tr><td class="concise-ing">1 tbsp Lemon Juice</td></tr><tr><td class="concise-ing">1 tsp Prepared Mustard</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/8 tsp Pepper</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-crab-salad">
     <header class="card-header">
       <div class="card-top">
@@ -4621,6 +4760,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">10 Imitation Crab Legs</td><td class="concise-step" rowspan="6">toss together<br>lightly</td></tr><tr><td class="concise-ing">1/2 Head Shredded Lettuce</td></tr><tr><td class="concise-ing">3 Ribs Celery, diced</td></tr><tr><td class="concise-ing">2 Eggs, hard-boiled &amp; chopped</td></tr><tr><td class="concise-ing">5 tbsp Mayonnaise</td></tr><tr><td class="concise-ing">Lowry Seasoning, optional</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-grilled-salmon">
     <header class="card-header">
       <div class="card-top">
@@ -4658,6 +4798,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 (5 to 8 lb) Whole Salmon</td><td class="concise-step">wash &amp; pat dry</td><td class="concise-step" rowspan="6">season inside,<br>dot w/ butter &amp;<br>stuff cavity</td><td class="concise-step" rowspan="7">brush &amp; wrap in<br>heavy-duty foil<br>(double-fold seal)</td><td class="concise-step" rowspan="7">grill 45 min,<br>turning every<br>10 min; test<br>for doneness</td><td class="concise-step" rowspan="8">serve w/<br>lemon wedges</td></tr><tr><td class="concise-ing">Salt &amp; Pepper</td><td class="concise-spacer" rowspan="5"></td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine</td></tr><tr><td class="concise-ing">1/2 medium Onion, sliced</td></tr><tr><td class="concise-ing">1/2 Lemon, sliced</td></tr><tr><td class="concise-ing">2 or 3 sprigs fresh Parsley</td></tr><tr><td class="concise-ing">Oil</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">Lemon Wedges</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-haddock-and-herbs">
     <header class="card-header">
       <div class="card-top">
@@ -4695,6 +4836,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Butter 11 3/4 x 7 1/2 x 1 3/4&quot; baking dish; preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 # Haddock Fillets</td><td class="concise-spacer"></td><td class="concise-step" rowspan="7">pour over fish<br>in dish</td><td class="concise-step" rowspan="7">bake 350°F<br>20–30 min,<br>basting frequently,<br>until fish flakes</td></tr><tr><td class="concise-ing">1 can (1 lb) Tomatoes</td><td class="concise-step" rowspan="6">combine</td></tr><tr><td class="concise-ing">1 Clove Garlic, minced</td></tr><tr><td class="concise-ing">1 tbsp Salad Oil</td></tr><tr><td class="concise-ing">1 tsp Parsley Flakes</td></tr><tr><td class="concise-ing">1/4 tsp Oregano, dried</td></tr><tr><td class="concise-ing">1/4 tsp Thyme, dried</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-sole-one-pan-dish">
     <header class="card-header">
       <div class="card-top">
@@ -4732,6 +4874,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">4 tbsp Butter (of 7 tbsp)</td><td class="concise-step">grease<br>baking dish</td><td class="concise-step" rowspan="2">scatter shallots<br>in greased dish</td><td class="concise-step" rowspan="6">lay fish atop<br>shallots; top w/<br>mushrooms, herbs<br>&amp; seasoning</td><td class="concise-step" rowspan="8">dust w/ crumbs<br>&amp; dot w/ small<br>butter pieces</td><td class="concise-step" rowspan="8">bake 350°F<br>10–12 min</td></tr><tr><td class="concise-ing">2 tbsp Shallots, minced</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">4 fillets of Sole, 4 - 6 oz each</td><td class="concise-spacer" rowspan="4" colspan="2"></td></tr><tr><td class="concise-ing">1 1/2 cups Mushrooms, fresh &amp; slice</td></tr><tr><td class="concise-ing">Salt &amp; White Pepper, to taste</td></tr><tr><td class="concise-ing">2 tbsp Parsley, minced</td></tr><tr><td class="concise-ing">1 cup Breadcrumbs, fresh</td><td class="concise-spacer" rowspan="2" colspan="3"></td></tr><tr><td class="concise-ing">3 tbsp Butter (of 7 tbsp)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-tuna-casserole">
     <header class="card-header">
       <div class="card-top">
@@ -4772,6 +4915,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Grease 2-qt casserole dish; preheat oven to 350°F</td></tr><tr><td class="concise-ing">1/2 cup Celery, chopped</td><td class="concise-step" rowspan="3">sauté in<br>large skillet</td><td class="concise-step" rowspan="9">add &amp; mix</td><td class="concise-step" rowspan="10">combine in<br>greased 2-qt<br>casserole</td><td class="concise-step" rowspan="12">sprinkle<br>topping over<br>casserole</td><td class="concise-step" rowspan="12">bake 350°F<br>25–30 min<br>until browned<br>&amp; bubbly</td></tr><tr><td class="concise-ing">1/4 cup Onion, chopped</td></tr><tr><td class="concise-ing">2 tbsp. Butter or Margarine</td></tr><tr><td class="concise-ing">(1) 6 1/2-oz can Tuna, undrained</td><td class="concise-spacer" rowspan="6"></td></tr><tr><td class="concise-ing">(1) 10 1/2-oz can Mushroom Soup</td></tr><tr><td class="concise-ing">1/2 cup Mayonnaise</td></tr><tr><td class="concise-ing">1 cup Milk</td></tr><tr><td class="concise-ing">4-oz can Sliced Mushrooms, drained</td></tr><tr><td class="concise-ing">1 tbsp. Pimento, chopped</td></tr><tr><td class="concise-ing">8-oz Wide Noodles, cooked</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Bread Crumbs</td><td class="concise-step" rowspan="2" colspan="3">combine</td></tr><tr><td class="concise-ing">2 tbsp Butter or Margarine, melted</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-seafood-tuna-cups">
     <header class="card-header">
       <div class="card-top">
@@ -4810,6 +4954,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 small can Tuna</td><td class="concise-step" rowspan="7">mix in bowl</td><td class="concise-step" rowspan="7">mold w/ 1/4 cup<br>measure &amp; place<br>in muffin cups</td><td class="concise-step" rowspan="7">cover w/ foil &amp;<br>bake 350°F<br>30 min</td></tr><tr><td class="concise-ing">1/2 Cup green Celery tops, chopped</td></tr><tr><td class="concise-ing">16 Soda Crackers</td></tr><tr><td class="concise-ing">1 tsp Parsley or Sweet Basil</td></tr><tr><td class="concise-ing">1 Egg</td></tr><tr><td class="concise-ing">1 small Onion, diced</td></tr><tr><td class="concise-ing">Grated Cheese, Pepper &amp; Salt</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Makes 6 tuna cups (serves 3)</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-soups-carrot-soup">
     <header class="card-header">
       <div class="card-top">
@@ -4846,6 +4991,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">20 Carrots, medium size</td><td class="concise-step">trim &amp; halve<br>(unpeeled)</td><td class="concise-step" rowspan="2">cover in pot,<br>boil, then simmer<br>~40 min until tender</td><td class="concise-step" rowspan="5">remove bay leaves;<br>puree smooth in blender<br>w/ carrot cooking liquid<br>to consistency</td><td class="concise-step" rowspan="6">season</td></tr><tr><td class="concise-ing">Chicken Broth</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">3 Onions, peeled &amp; diced</td><td class="concise-step" rowspan="3" colspan="2">saute until<br>onion translucent</td></tr><tr><td class="concise-ing">3 Bay Leaves</td></tr><tr><td class="concise-ing">2 tbsp Canola Oil</td></tr><tr><td class="concise-ing">Salt, Pepper to taste</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-soups-chicken-soup">
     <header class="card-header">
       <div class="card-top">
@@ -4886,6 +5032,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">4 to 5# Chicken</td><td class="concise-step" rowspan="2">bring to hard boil<br>in stock pot;<br>skim surface</td><td class="concise-step" rowspan="9">add &amp; simmer<br>slowly ~2 1/2 hrs</td><td class="concise-step" rowspan="12">add whole for<br>last 30 min<br>(3 hrs total)</td></tr><tr><td class="concise-ing">16 cups Water</td></tr><tr><td class="concise-ing">1 tsp Salt</td><td class="concise-spacer" rowspan="7"></td></tr><tr><td class="concise-ing">12 Peppercorns</td></tr><tr><td class="concise-ing">1 clove Garlic</td></tr><tr><td class="concise-ing">1 med. Onion, with skin</td></tr><tr><td class="concise-ing">1 to 2 Chicken Bouillon Cubes</td></tr><tr><td class="concise-ing">3 ribs Celery, with leaves</td></tr><tr><td class="concise-ing">Parsley leaves , sml bunch</td></tr><tr><td class="concise-ing">3 Potatoes</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">6 Carrots</td></tr><tr><td class="concise-ing">1 Parsley Root</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Remove chicken &amp; vegetables; strain soup if desired</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-soups-pumpkin-soup">
     <header class="card-header">
       <div class="card-top">
@@ -4925,6 +5072,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 400°F; oil baking sheet</td></tr><tr><td class="concise-ing">2 cups Cooked Pumpkin (from 2 1/2# Pumpkin)</td><td class="concise-step">halve &amp; seed 2 1/2#<br>pumpkin; bake 400°F<br>skin-side up ~1 hr;<br>cool &amp; peel</td><td class="concise-step" rowspan="8">stir in &amp;<br>simmer 15 min</td><td class="concise-step" rowspan="8">puree in blender;<br>return to pan</td><td class="concise-step" rowspan="9">stir in &amp; heat<br>(do not boil)</td></tr><tr><td class="concise-ing">1/4 cup Butter or Margarine</td><td class="concise-step" rowspan="2">saute until<br>golden</td></tr><tr><td class="concise-ing">3/4 cup Onion, finely chopped</td></tr><tr><td class="concise-ing">3 cups Chicken Stock</td><td class="concise-spacer" rowspan="5"></td></tr><tr><td class="concise-ing">1 tsp Paprika</td></tr><tr><td class="concise-ing">1 tsp Sugar</td></tr><tr><td class="concise-ing">1/8 tsp Chilli Powder</td></tr><tr><td class="concise-ing">Salt &amp; Pepper to taste</td></tr><tr><td class="concise-ing">1 cup Half &amp; Half</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Serve with a dollop of sour cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-soups-split-pea-soup">
     <header class="card-header">
       <div class="card-top">
@@ -4966,6 +5114,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">16 oz Pkg Green Split Peas</td><td class="concise-step" rowspan="9">combine in deep pot<br>&amp; simmer uncovered<br>1 1/2 hrs</td><td class="concise-step" rowspan="9">remove ham shank,<br>trim meat off bone<br>&amp; return to pot</td><td class="concise-step" rowspan="11">stir in &amp; simmer<br>uncovered 1 1/2–2 hrs<br>to desired thickness</td></tr><tr><td class="concise-ing">3 qts Water</td></tr><tr><td class="concise-ing">1 sml Ham Shank or Hock ( 1 1/2#)</td></tr><tr><td class="concise-ing">1 lg Onion, finely chopped</td></tr><tr><td class="concise-ing">2 Chicken Bouillon Cubes</td></tr><tr><td class="concise-ing">1/2 tsp Garlic Powder</td></tr><tr><td class="concise-ing">1/2 tsp Oregano Leaves</td></tr><tr><td class="concise-ing">1/2 tsp Pepper</td></tr><tr><td class="concise-ing">1 Bay Leaf</td></tr><tr><td class="concise-ing">1 1/2 cup Carrots, thinly sliced</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 cup Celery, chopped</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-broccoli-and-rice">
     <header class="card-header">
       <div class="card-top">
@@ -5002,6 +5151,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Grease casserole dish; preheat oven to 300°F</td></tr><tr><td class="concise-ing">1 lg Onion</td><td class="concise-step" rowspan="2">sauté</td><td class="concise-step" rowspan="6">add &amp; cook<br>10 min</td><td class="concise-step" rowspan="6">add rice<br>(cooked in 2 cups<br>water until tender)</td><td class="concise-step" rowspan="6">pour into greased<br>casserole &amp; bake<br>300°F<br>30 min</td></tr><tr><td class="concise-ing">1 stick Margarine</td></tr><tr><td class="concise-ing">1 can Cream of Chicken Soup</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">1/2 cup Evaporated Milk</td></tr><tr><td class="concise-ing">8 oz jar Cheese Whiz</td></tr><tr><td class="concise-ing">2 boxes Broccoli, chopped</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-broccoli-casserole">
     <header class="card-header">
       <div class="card-top">
@@ -5039,6 +5189,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 # bag plus 10 oz box frozen chopped Broccoli, cooked slightly &amp; drained</td><td class="concise-spacer"></td><td class="concise-step" rowspan="7">place broccoli in<br>13x9&quot; pan, pour<br>sauce over &amp;<br>mix well</td><td class="concise-step" rowspan="7">bake 350°F<br>40–45 min<br>until set</td></tr><tr><td class="concise-ing">1 can Cream of Mushroom Soup</td><td class="concise-step" rowspan="6">blend until<br>creamy</td></tr><tr><td class="concise-ing">1 cup Cheddar Cheese, grated</td></tr><tr><td class="concise-ing">1 cup Mayonnaise</td></tr><tr><td class="concise-ing">1/2 cup Onion, coarsely chopped</td></tr><tr><td class="concise-ing">2 Eggs</td></tr><tr><td class="concise-ing">Salt &amp; Pepper to taste</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-cabbage-and-vegetables">
     <header class="card-header">
       <div class="card-top">
@@ -5077,6 +5228,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">3 cups Cabbage</td><td class="concise-step" rowspan="8">combine &amp; cook<br>~10 min</td></tr><tr><td class="concise-ing">1 cup Celery</td></tr><tr><td class="concise-ing">1 cup Green Pepper</td></tr><tr><td class="concise-ing">1/4 cup Onion, chopped</td></tr><tr><td class="concise-ing">2 tbsp Bacon Drippings</td></tr><tr><td class="concise-ing">2 tbsp Water</td></tr><tr><td class="concise-ing">1 1/2 tsp Salt</td></tr><tr><td class="concise-ing">Pepper to Taste</td></tr><tr class="concise-banner concise-finish"><td colspan="2">Good with ham or pork</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-cottage-potatoes">
     <header class="card-header">
       <div class="card-top">
@@ -5114,6 +5266,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Grease casserole dish; preheat oven to 350°F</td></tr><tr><td class="concise-ing">10 med Red Potatoes, cook &amp; cube</td><td class="concise-step" rowspan="5">layer in<br>greased dish</td><td class="concise-step" rowspan="6">pour over<br>entire surface</td><td class="concise-step" rowspan="7">distribute<br>cubed bread<br>on top</td><td class="concise-step" rowspan="7">bake 350°F<br>45 min</td></tr><tr><td class="concise-ing">1 medium Green Pepper, chopped</td></tr><tr><td class="concise-ing">2 tbsp Red Bell Pepper, chopped</td></tr><tr><td class="concise-ing">1 medium Onion, chopped</td></tr><tr><td class="concise-ing">1/2# Velveeta Cheese, cubed</td></tr><tr><td class="concise-ing">1 cup melted Butter, or less</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">2 slices White Bread, cubed</td><td class="concise-spacer" colspan="2"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-creole-cauliflower">
     <header class="card-header">
       <div class="card-top">
@@ -5153,6 +5306,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/3 cup Onion, chopped</td><td class="concise-step" rowspan="3">sauté until<br>lightly browned<br>10 min</td><td class="concise-step" rowspan="4">blend in<br>flour</td><td class="concise-step" rowspan="7">add, stir &amp; cook<br>until thickened</td><td class="concise-step" rowspan="8">add<br>cauliflower</td><td class="concise-step" rowspan="9">serve on<br>buttered toast</td></tr><tr><td class="concise-ing">1/2 cup Green Pepper, chopped</td></tr><tr><td class="concise-ing">1/4 cup Butter or Margarine</td></tr><tr><td class="concise-ing">3 tbsp Flour</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">3 fresh medium Tomatoes, diced</td><td class="concise-spacer" rowspan="3" colspan="2"></td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/8 tsp Pepper</td></tr><tr><td class="concise-ing">3 cups Cauliflowerets, cooked</td><td class="concise-spacer" colspan="3"></td></tr><tr><td class="concise-ing">Buttered Toast</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-dill-squash">
     <header class="card-header">
       <div class="card-top">
@@ -5189,6 +5343,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1 medium Yellow Squash</td><td class="concise-step">slice 1/4&quot; thick</td><td class="concise-step" rowspan="6">combine</td><td class="concise-step" rowspan="6">cover &amp; cook<br>over low heat<br>8–10 min<br>until tender,<br>stirring<br>occasionally</td></tr><tr><td class="concise-ing">2 tbsp Butter</td><td class="concise-step">melt in skillet</td></tr><tr><td class="concise-ing">1 tbsp Parsley, fresh &amp; snipped</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">1/4 tsp Dill Weed</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">Dash of Onion Powder</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Serve immediately</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-eggplant-parmesan">
     <header class="card-header">
       <div class="card-top">
@@ -5229,6 +5384,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Grease casserole dish; preheat oven to 375°F</td></tr><tr><td class="concise-ing">1 Eggplant, medium</td><td class="concise-step">peel &amp; slice<br>thin</td><td class="concise-step" rowspan="2">season</td><td class="concise-step" rowspan="4">dredge in flour,<br>brown both sides<br>in oil &amp; drain<br>on paper</td><td class="concise-step" rowspan="8">layer in dish,<br>sprinkling each<br>layer; top w/<br>tomato layer</td><td class="concise-step" rowspan="10">sprinkle w/<br>crumbs &amp; layer<br>cheese on top</td><td class="concise-step" rowspan="10">bake 375°F<br>45 min<br>(cover to prevent<br>cheese browning)</td></tr><tr><td class="concise-ing">Salt &amp; Pepper</td><td class="concise-spacer"></td></tr><tr><td class="concise-ing">1 cup Flour</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">Cooking Oil</td></tr><tr><td class="concise-ing">4 Medium Tomatoes, sliced</td><td class="concise-spacer" rowspan="4" colspan="3"></td></tr><tr><td class="concise-ing">1/2 cup Onion, finely chopped</td></tr><tr><td class="concise-ing">1/4 cup Butter or Margarine</td></tr><tr><td class="concise-ing">2 tbsp Brown Sugar</td></tr><tr><td class="concise-ing">1/2 cup Buttered Bread Crumbs</td><td class="concise-spacer" rowspan="2" colspan="4"></td></tr><tr><td class="concise-ing">1/2 # Mozzarella Cheese, sliced</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-green-bean-casserole">
     <header class="card-header">
       <div class="card-top">
@@ -5265,6 +5421,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">1 can Cr Mushroom Soup (10 3/4 oz)</td><td class="concise-step" rowspan="6">mix in 1 1/2-qt<br>casserole</td><td class="concise-step" rowspan="6">bake 350°F<br>25 min<br>or until hot</td><td class="concise-step" rowspan="7">stir &amp; sprinkle<br>on top</td><td class="concise-step" rowspan="7">bake 5 min<br>until onions<br>are golden</td></tr><tr><td class="concise-ing">1/2 cup Milk</td></tr><tr><td class="concise-ing">1 tsp Soy Sauce, optional</td></tr><tr><td class="concise-ing">Dash Pepper</td></tr><tr><td class="concise-ing">4 cups Green Beans, cooked</td></tr><tr><td class="concise-ing">2/3 cup Fr Fried Onions (1/2 of 1 1/3 cup / 2.8 oz)</td></tr><tr><td class="concise-ing">2/3 cup Fr Fried Onions (remaining 1/2)</td><td class="concise-spacer" colspan="2"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-hash-potatoes-and-cheddar">
     <header class="card-header">
       <div class="card-top">
@@ -5300,6 +5457,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Grease casserole dish; preheat oven to 350°F</td></tr><tr><td class="concise-ing">2# pkg frozen hash brown potatoes</td><td class="concise-step">thaw</td><td class="concise-step" rowspan="5">mix together</td><td class="concise-step" rowspan="5">bake 350°F<br>~1 to 1 1/4 hrs</td></tr><tr><td class="concise-ing">1 can Cream of Chicken Soup</td><td class="concise-spacer" rowspan="4"></td></tr><tr><td class="concise-ing">1 sml Onion</td></tr><tr><td class="concise-ing">2 cups Shredded Cheddar Cheese</td></tr><tr><td class="concise-ing">1 pt Sour Cream</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-parsnip-fry-cakes">
     <header class="card-header">
       <div class="card-top">
@@ -5338,6 +5496,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">2 cups Parsnips, cooked</td><td class="concise-step">mash</td><td class="concise-step" rowspan="6">mix well &amp;<br>shape into<br>1/2&quot; patties</td><td class="concise-step" rowspan="7">coat both sides<br>w/ flour</td><td class="concise-step" rowspan="8">fry over med. heat,<br>turning to brown</td></tr><tr><td class="concise-ing">1/2 cup dry Bread Crumbs</td><td class="concise-spacer" rowspan="5"></td></tr><tr><td class="concise-ing">1 Egg</td></tr><tr><td class="concise-ing">1 tsp Sugar</td></tr><tr><td class="concise-ing">1 tsp Lemon Juice</td></tr><tr><td class="concise-ing">1 tsp Paprika</td></tr><tr><td class="concise-ing">1/2 cup Flour</td><td class="concise-spacer" colspan="2"></td></tr><tr><td class="concise-ing">1/2 cup Bacon Drippings</td><td class="concise-spacer" colspan="3"></td></tr><tr class="concise-banner concise-finish"><td colspan="5">Serve immediately</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-potatoes-red-hots">
     <header class="card-header">
       <div class="card-top">
@@ -5373,6 +5532,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Preheat oven to 375°F</td></tr><tr><td class="concise-ing">3 # little Red Potatoes</td><td class="concise-step">halve or quarter</td><td class="concise-step" rowspan="5">toss in roasting<br>pan w/ 2/3 of<br>mixture<br>(reserve 1/3)</td><td class="concise-step" rowspan="5">bake uncovered<br>30–40 min until<br>tender &amp; browned</td><td class="concise-step" rowspan="5">toss w/ reserved<br>1/3 mixture &amp;<br>warm thoroughly<br>in oven</td></tr><tr><td class="concise-ing">1/3 cup extra-virgin Olive Oil</td><td class="concise-step" rowspan="4">combine in<br>small bowl</td></tr><tr><td class="concise-ing">2 tbsp prepared grainy Mustard</td></tr><tr><td class="concise-ing">1 tsp Cayenne Pepper</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-red-cabbage">
     <header class="card-header">
       <div class="card-top">
@@ -5410,6 +5570,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr><td class="concise-ing">1/2 cup Water</td><td class="concise-step" rowspan="6">mix in saucepan<br>&amp; simmer 1 min</td><td class="concise-step" rowspan="7">add cabbage &amp;<br>simmer 15 min,<br>stirring occasionally,<br>until tender &amp;<br>raspberry color</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1 500 mg Vitamin C, pulverized</td></tr><tr><td class="concise-ing">1/3 cup Cider Vinegar</td></tr><tr><td class="concise-ing">1/3 cup Brown Sugar</td></tr><tr><td class="concise-ing">3 - 4 Whole Cloves</td></tr><tr><td class="concise-ing">4 - 6 cups finely shredded Cabbage (about 1/2 large head)</td><td class="concise-spacer"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-red-potatoes-and-rosemary">
     <header class="card-header">
       <div class="card-top">
@@ -5447,6 +5608,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Preheat oven to 375°F</td></tr><tr><td class="concise-ing">3 # Sml Red Potatoes</td><td class="concise-step">halve or quarter</td><td class="concise-step" rowspan="7">combine</td><td class="concise-step" rowspan="7">bake 375°F<br>30–40 min<br>or until done</td></tr><tr><td class="concise-ing">1/3 cup Olive Oil</td><td class="concise-spacer" rowspan="6"></td></tr><tr><td class="concise-ing">3 cloves Garlic, crushed</td></tr><tr><td class="concise-ing">1 tbsp Rosemary Leaves, dried OR 2 tbsp Rosemary, fresh</td></tr><tr><td class="concise-ing">1/2 tsp Salt</td></tr><tr><td class="concise-ing">1/2 tsp Pepper</td></tr><tr><td class="concise-ing">1/4 cup Parmesan Cheese, grated</td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-scalloped-ham-and-potatoes">
     <header class="card-header">
       <div class="card-top">
@@ -5486,6 +5648,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="5">Butter shallow 8x14&quot; pyrex dish; preheat oven to 350°F</td></tr><tr><td class="concise-ing">4 cups heavy Whipping Cream</td><td class="concise-step" rowspan="5">combine in heavy<br>saucepan, boil,<br>simmer 10–12 min<br>until reduced by 1/3</td><td class="concise-step" rowspan="8">layer 1/2 ham,<br>potatoes &amp; onion,<br>1/2 sauce;<br>repeat layers</td><td class="concise-step" rowspan="8">bake 350°F<br>1 hr until<br>brown &amp; bubbly</td><td class="concise-step" rowspan="9">garnish w/<br>parsley</td></tr><tr><td class="concise-ing">2 cloves Garlic, slivered</td></tr><tr><td class="concise-ing">1 tsp dried Thyme leaves</td></tr><tr><td class="concise-ing">1 tsp Salt</td></tr><tr><td class="concise-ing">1/2 tsp Pepper</td></tr><tr><td class="concise-ing">1 # Ham, sliced</td><td class="concise-spacer" rowspan="3"></td></tr><tr><td class="concise-ing">2 # Potatoes, peeled &amp; thinly sliced</td></tr><tr><td class="concise-ing">1 lg Onion, thinly sliced</td></tr><tr><td class="concise-ing">1 tbsp fresh Parsley, chopped</td><td class="concise-spacer" colspan="3"></td></tr></tbody></table></div></div>
   </article><article class="recipe-card" id="recipe-vegetables-zucchini-potato-pancakes">
     <header class="card-header">
       <div class="card-top">
@@ -5522,6 +5685,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table"><tbody><tr class="concise-banner concise-prep"><td colspan="4">Lightly oil griddle or skillet</td></tr><tr><td class="concise-ing">1 cup Zucchini, grated &amp; unpeeled</td><td class="concise-spacer" rowspan="3"></td><td class="concise-step" rowspan="6">stir veggies<br>into egg mix</td><td class="concise-step" rowspan="6">drop 1/4 cup<br>batter, flatten<br>w/ fork &amp; fry<br>~5 min per side<br>until crisp &amp; brown</td></tr><tr><td class="concise-ing">2 med Potatoes, peeled &amp; grated</td></tr><tr><td class="concise-ing">1 tbsp Onion, finely minced</td></tr><tr><td class="concise-ing">3 Eggs</td><td class="concise-step" rowspan="3">beat together</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">Dash of Pepper</td></tr><tr class="concise-banner concise-finish"><td colspan="4">Makes 8 to 10 pancakes</td></tr></tbody></table></div></div>
   </article>
     </div>
 

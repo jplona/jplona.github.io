@@ -16,3 +16,13 @@ Missing: false
 
 ## Instructions
 In medium bowl, combine all ingredients. Chill at least 2 hours. Serve with your favorite dippers.
+
+## Concise
+> chill | at least 2 hrs
+  > combine in | medium bowl
+    - 1 envelope Lipton Veg. Soup Mix
+    - 8 oz Sour Cream, light or reg.
+    - 1 cup Mayo, light or reg.
+    - 10 oz pkg. frozen Spinach, chopped
+    - 8 oz water Chestnuts, drain & chop
+finish: Serve with your favorite dippers

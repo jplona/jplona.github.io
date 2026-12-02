@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-cookies">Cookies</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>
@@ -78,6 +78,11 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table is-interactive"><tbody><tr class="concise-banner concise-prep"><td colspan="7">Preheat oven to 350°F; use ungreased cookie sheet</td></tr><tr><td class="concise-ing">[1/2 cup Butter — omitted on card]</td><td class="concise-step" rowspan="2">beat butter till soft,<br>add sugar &amp; beat well</td><td class="concise-step" rowspan="4">beat in</td><td class="concise-step" rowspan="9">beat until<br>well mixed</td><td class="concise-step" rowspan="10">1&quot; balls 2&quot; apart,<br>press thumbprint,<br>place cherry in center</td><td class="concise-step" rowspan="12">spoon 1 tsp frosting<br>over each cherry<br>(spread to cover)</td><td class="concise-step" rowspan="12">bake 350°F<br>~10 min</td></tr><tr><td class="concise-ing">1 cup Sugar</td></tr><tr><td class="concise-ing">1 Egg</td><td class="concise-spacer" rowspan="2"></td></tr><tr><td class="concise-ing">1 1/2 tsp Vanilla</td></tr><tr><td class="concise-ing">1 1/2 cups all-purpose flour</td><td class="concise-step" rowspan="5" colspan="2">stir together</td></tr><tr><td class="concise-ing">1/2 cup Unsweetened Cocoa Powder</td></tr><tr><td class="concise-ing">1/4 tsp Salt</td></tr><tr><td class="concise-ing">1/4 tsp Baking Powder</td></tr><tr><td class="concise-ing">1/4 tsp Baking Soda</td></tr><tr><td class="concise-ing">10 oz jar Maraschino Cherries</td><td class="concise-step" colspan="3">drain cherries &amp;<br>reserve juice</td></tr><tr><td class="concise-ing">1 cup Semisweet Chocolate pieces</td><td class="concise-step" rowspan="2">melt &amp; stir<br>over low heat</td><td class="concise-step" rowspan="2" colspan="3">stir in 4 tsp<br>reserved cherry juice<br>(more to thin if needed)</td></tr><tr><td class="concise-ing">1/2 cup Sweetened Condensed Milk</td></tr><tr class="concise-banner concise-finish"><td colspan="7">Remove &amp; cool; makes about 36 to 40 cookies</td></tr></tbody></table></div>
+        <aside class="recipe-notes">
+          <h2>Family Note</h2>
+          <p>Grandma&#x27;s card omits the butter measurement from the ingredient list (and skips adding the egg &amp; vanilla in the directions) — standard Chocolate Cherry Thumbprint recipes of this type use 1/2 cup butter.</p>
+        </aside></div>
   </article>
     <div class="recipe-feedback no-print"><a class="btn-secondary" href="mailto:recipes@plona.family?subject=Recipe%20correction%3A%20Choc.%20Cherry%20Cookie&amp;body=Recipe%3A%20Choc.%20Cherry%20Cookie%0D%0APage%3A%20https%3A%2F%2Frecipes.plona.family%2Frecipes%2Fcookies%2Fchoc-cherry-cookie%2F%0D%0A%0D%0AWhat%20should%20be%20corrected%20or%20updated%3F%0D%0A%0D%0A">Send a Correction</a><a class="btn-secondary" href="mailto:recipes@plona.family?subject=New%20family%20recipe%20submission&amp;body=Recipe%20Title%3A%20%0D%0ACategory%20%28e.g.%2C%20Cookies%2C%20Pies%2C%20Soups%29%3A%20%0D%0AFrom%20the%20kitchen%20of%20%2F%20Source%3A%20%0D%0APrep%20Time%20%26%20Servings%20%28optional%29%3A%20%0D%0A%0D%0AIngredients%3A%0D%0A-%20%0D%0A%0D%0AInstructions%3A%0D%0A%0D%0A%0D%0AFamily%20notes%20or%20memories%20%28optional%20%E2%80%94%20feel%20free%20to%20attach%20a%20photo%20too%21%29%3A%0D%0A">Submit a Recipe</a></div>
   </main>

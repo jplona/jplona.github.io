@@ -19,3 +19,19 @@ MELT butter in ungreased 13x9" pan. SPRINKLE brown sugar evenly in pan. ARRANGE 
 
 ## Notes
 Duncan Hines Moist Deluxe Yellow Cake Mix may also be used.
+
+## Concise
+prep: Preheat oven to 350°F
+prep: Have ungreased 13x9" pan ready
+> pour batter over; | bake 350°F | 40 min
+  > place cut-side up | in slice centers
+    > arrange on | brown sugar
+      > sprinkle evenly
+        > melt in | 13x9" pan
+          - 1/2 cup Butter or Margarine
+        - 1 cup firmly packed Brown Sugar
+      - 20 oz Can Pineapple slices, drained
+    - Maraschino Cherries, drain & halve
+  > prepare per | Basic Recipe
+    - 1 pkg Duncan Hines Moist Deluxe Pineapple Supreme Cake Mix
+finish: Done when toothpick in center comes out clean; cool 5 min in pan, then invert onto plate

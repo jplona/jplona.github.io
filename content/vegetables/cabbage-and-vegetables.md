@@ -19,3 +19,15 @@ Missing: false
 
 ## Instructions
 Combine ingredients and cook about 10 min. Good with Ham or Pork.
+
+## Concise
+> combine & cook | ~10 min
+  - 3 cups Cabbage
+  - 1 cup Celery
+  - 1 cup Green Pepper
+  - 1/4 cup Onion, chopped
+  - 2 tbsp Bacon Drippings
+  - 2 tbsp Water
+  - 1 1/2 tsp Salt
+  - Pepper to Taste
+finish: Good with ham or pork

@@ -27,6 +27,21 @@
   --radius: 10px;
 }
 
+[data-theme="concise"] {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --surface-muted: #e8eef5;
+  --ink: #141920;
+  --muted: #4b5563;
+  --accent: #1d4f7a;
+  --accent-soft: #e6f0f8;
+  --border: #c9d5e2;
+  --rule: #1d4f7a;
+  --shadow: 0 2px 8px rgba(20, 25, 32, 0.06);
+  --radius: 6px;
+  --grid-line: #1d4f7a;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -170,6 +185,8 @@ a {
 
 .nav-actions {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.5rem;
 }
 
@@ -748,8 +765,90 @@ a {
 
 [data-theme="modern"] .card-clipart,
 [data-theme="modern"] .card-thumb,
-[data-theme="modern"] .classic-colon {
+[data-theme="modern"] .classic-colon,
+[data-theme="concise"] .card-clipart,
+[data-theme="concise"] .card-thumb,
+[data-theme="concise"] .classic-colon {
   display: none;
+}
+
+.concise-view {
+  display: none;
+}
+
+[data-theme="concise"] .recipe-columns {
+  display: none !important;
+}
+
+[data-theme="concise"] .concise-view {
+  display: block;
+}
+
+[data-theme="concise"] .recipe-card {
+  border-top: 4px solid var(--accent);
+}
+
+[data-theme="concise"] .recipe-card .card-header {
+  border-bottom: 0;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.concise-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.concise-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid var(--grid-line, #1d4f7a);
+  background: #ffffff;
+  color: #141920;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.35;
+}
+
+.concise-table td {
+  border: 1.5px solid var(--grid-line, #1d4f7a);
+  vertical-align: middle;
+}
+
+.concise-banner td {
+  text-align: center;
+  background: #f8fafc;
+  font-weight: 500;
+  padding: 0.42rem 0.75rem;
+}
+
+.concise-ing {
+  text-align: left;
+  width: 42%;
+  min-width: 165px;
+  padding: 0.42rem 0.65rem;
+}
+
+.concise-step {
+  text-align: center;
+  min-width: 64px;
+  padding: 0.42rem 0.55rem;
+}
+
+.concise-spacer {
+  padding: 0;
+  background: #ffffff;
+}
+
+.concise-table.is-interactive td:not(.concise-spacer) {
+  cursor: pointer;
+}
+
+.concise-table.is-interactive td.is-done {
+  text-decoration: line-through;
+  opacity: 0.45;
+  background: #f4f6f8;
 }
 
 [data-theme="classic"] .btn-outline,
@@ -926,5 +1025,27 @@ a {
     padding: 0.7rem 0 0.15rem 1rem;
     border-left: 1.5px solid #111111;
     flex: 1;
+  }
+  [data-theme="concise"] .concise-table-wrap {
+    overflow: visible;
+  }
+  [data-theme="concise"] .concise-table {
+    border: 1.5px solid #1d4f7a;
+    font-size: 9.5pt;
+    line-height: 1.3;
+  }
+  [data-theme="concise"] .concise-table td {
+    border: 1px solid #1d4f7a;
+  }
+  [data-theme="concise"] .concise-ing {
+    min-width: 0;
+    padding: 3pt 5pt;
+  }
+  [data-theme="concise"] .concise-step {
+    min-width: 0;
+    padding: 3pt 4pt;
+  }
+  [data-theme="concise"] .concise-banner td {
+    padding: 3pt 6pt;
   }
 }

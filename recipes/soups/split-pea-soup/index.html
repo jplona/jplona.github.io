@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-soups">Soups</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>
@@ -73,6 +73,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table is-interactive"><tbody><tr><td class="concise-ing">16 oz Pkg Green Split Peas</td><td class="concise-step" rowspan="9">combine in deep pot<br>&amp; simmer uncovered<br>1 1/2 hrs</td><td class="concise-step" rowspan="9">remove ham shank,<br>trim meat off bone<br>&amp; return to pot</td><td class="concise-step" rowspan="11">stir in &amp; simmer<br>uncovered 1 1/2–2 hrs<br>to desired thickness</td></tr><tr><td class="concise-ing">3 qts Water</td></tr><tr><td class="concise-ing">1 sml Ham Shank or Hock ( 1 1/2#)</td></tr><tr><td class="concise-ing">1 lg Onion, finely chopped</td></tr><tr><td class="concise-ing">2 Chicken Bouillon Cubes</td></tr><tr><td class="concise-ing">1/2 tsp Garlic Powder</td></tr><tr><td class="concise-ing">1/2 tsp Oregano Leaves</td></tr><tr><td class="concise-ing">1/2 tsp Pepper</td></tr><tr><td class="concise-ing">1 Bay Leaf</td></tr><tr><td class="concise-ing">1 1/2 cup Carrots, thinly sliced</td><td class="concise-spacer" rowspan="2" colspan="2"></td></tr><tr><td class="concise-ing">1 cup Celery, chopped</td></tr></tbody></table></div></div>
   </article>
     <div class="recipe-feedback no-print"><a class="btn-secondary" href="mailto:recipes@plona.family?subject=Recipe%20correction%3A%20Split%20Pea%20Soup&amp;body=Recipe%3A%20Split%20Pea%20Soup%0D%0APage%3A%20https%3A%2F%2Frecipes.plona.family%2Frecipes%2Fsoups%2Fsplit-pea-soup%2F%0D%0A%0D%0AWhat%20should%20be%20corrected%20or%20updated%3F%0D%0A%0D%0A">Send a Correction</a><a class="btn-secondary" href="mailto:recipes@plona.family?subject=New%20family%20recipe%20submission&amp;body=Recipe%20Title%3A%20%0D%0ACategory%20%28e.g.%2C%20Cookies%2C%20Pies%2C%20Soups%29%3A%20%0D%0AFrom%20the%20kitchen%20of%20%2F%20Source%3A%20%0D%0APrep%20Time%20%26%20Servings%20%28optional%29%3A%20%0D%0A%0D%0AIngredients%3A%0D%0A-%20%0D%0A%0D%0AInstructions%3A%0D%0A%0D%0A%0D%0AFamily%20notes%20or%20memories%20%28optional%20%E2%80%94%20feel%20free%20to%20attach%20a%20photo%20too%21%29%3A%0D%0A">Submit a Recipe</a></div>
   </main>

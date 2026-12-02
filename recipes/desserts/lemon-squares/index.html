@@ -15,7 +15,7 @@
   <script>
     try {
       var t = localStorage.getItem("recipe-theme");
-      if (t === "modern" || t === "classic") document.documentElement.setAttribute("data-theme", t);
+      if (t === "modern" || t === "classic" || t === "concise") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
 </head>
@@ -26,7 +26,7 @@
       <a class="nav-cat" href="/#cat-desserts">Desserts</a>
     </div>
     <div class="nav-actions">
-      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button></div>
+      <div class="theme-switch" role="group" aria-label="Theme"><button type="button" class="theme-btn" data-set-theme="classic" aria-pressed="true">Classic Card</button><button type="button" class="theme-btn" data-set-theme="modern" aria-pressed="false">Modern</button><button type="button" class="theme-btn" data-set-theme="concise" aria-pressed="false">Concise</button></div>
       <button type="button" class="btn-secondary" id="wake-lock-btn" hidden>Keep screen on</button>
       <button type="button" class="btn-secondary" onclick="window.print()">Print</button>
     </div>
@@ -77,6 +77,7 @@
           </div>
         </section>
       </div>
+      <div class="concise-view"><div class="concise-table-wrap"><table class="concise-table is-interactive"><tbody><tr class="concise-banner concise-prep"><td colspan="6">Preheat oven to 350°F</td></tr><tr><td class="concise-ing">2 cups Flour</td><td class="concise-step" rowspan="3">mix &amp; press into<br>10x15&quot; cookie sheet</td><td class="concise-step" rowspan="3">bake 350°F<br>15–20 min;<br>cool completely</td><td class="concise-step" rowspan="5">spread over<br>cooled crust</td><td class="concise-step" rowspan="7">spread cooled<br>pie filling on top</td><td class="concise-step" rowspan="8">top w/ Cool Whip</td></tr><tr><td class="concise-ing">2 sticks Margarine, softened</td></tr><tr><td class="concise-ing">2 tbsp Sugar</td></tr><tr><td class="concise-ing">12 oz Cream Cheese</td><td class="concise-step" rowspan="2" colspan="2">beat until smooth</td></tr><tr><td class="concise-ing">1 1/2 cups Conf. Sugar</td></tr><tr><td class="concise-ing">2 boxes Lemon Pie Filling</td><td class="concise-step" rowspan="2" colspan="3">cook as directed;<br>cool</td></tr><tr><td class="concise-ing">4 tbsp Sugar</td></tr><tr><td class="concise-ing">8 oz Cool Whip</td><td class="concise-spacer" colspan="4"></td></tr></tbody></table></div></div>
   </article>
     <div class="recipe-feedback no-print"><a class="btn-secondary" href="mailto:recipes@plona.family?subject=Recipe%20correction%3A%20Lemon%20Squares&amp;body=Recipe%3A%20Lemon%20Squares%0D%0APage%3A%20https%3A%2F%2Frecipes.plona.family%2Frecipes%2Fdesserts%2Flemon-squares%2F%0D%0A%0D%0AWhat%20should%20be%20corrected%20or%20updated%3F%0D%0A%0D%0A">Send a Correction</a><a class="btn-secondary" href="mailto:recipes@plona.family?subject=New%20family%20recipe%20submission&amp;body=Recipe%20Title%3A%20%0D%0ACategory%20%28e.g.%2C%20Cookies%2C%20Pies%2C%20Soups%29%3A%20%0D%0AFrom%20the%20kitchen%20of%20%2F%20Source%3A%20%0D%0APrep%20Time%20%26%20Servings%20%28optional%29%3A%20%0D%0A%0D%0AIngredients%3A%0D%0A-%20%0D%0A%0D%0AInstructions%3A%0D%0A%0D%0A%0D%0AFamily%20notes%20or%20memories%20%28optional%20%E2%80%94%20feel%20free%20to%20attach%20a%20photo%20too%21%29%3A%0D%0A">Submit a Recipe</a></div>
   </main>

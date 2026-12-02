@@ -16,3 +16,12 @@ Missing: false
 
 ## Instructions
 Blend ingredients. Refrigerate.
+
+## Concise
+> blend
+  - 6 cups Cabbage, shredded
+  - 2 cups Apples, chopped, Red & Golden Delicious
+  - 1/2 cup Raisins
+  - 1/4 cup salted Peanuts
+  - Miracle Whip salad dressing
+finish: Refrigerate
